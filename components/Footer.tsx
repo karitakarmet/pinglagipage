@@ -13,6 +13,7 @@ import { useT } from '@/lib/useT';
 const navItems = [
   { key: 'about', href: '/about' },
   { key: 'ceilingTypes', href: '/ceiling-types' },
+  { key: 'pricing', href: '/pricing' },
   { key: 'faq', href: '/faq' },
   { key: 'contact', href: '/contact' },
 ] as const;
@@ -54,6 +55,11 @@ export default function Footer() {
                 </Link>
               </NextLink>
             ))}
+            <NextLink href='/privacy-policy' passHref legacyBehavior>
+              <Link color='whiteAlpha.800' fontSize='sm' _hover={{ color: 'accent.300' }}>
+                {t.privacyPolicy.title}
+              </Link>
+            </NextLink>
           </Stack>
 
           <Stack spacing={3}>

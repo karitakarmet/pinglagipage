@@ -80,11 +80,33 @@ type Dict = {
     hours: string;
     hoursNote: string;
   };
+  pricing: {
+    title: string;
+    heroTitle: string;
+    heroBody: string;
+    cta: string;
+    factorsTitle: string;
+    factors: { title: string; body: string }[];
+    processTitle: string;
+    processItems: string[];
+    whyTitle: string;
+    whyBody: string;
+    benefitsLabel: string[];
+  };
   footer: {
     tagline: string;
     navTitle: string;
     contactTitle: string;
     copyright: string;
+  };
+  privacyPolicy: {
+    title: string;
+    lastUpdated: string;
+    intro: string;
+    sections: { title: string; paragraphs: string[]; bullets: string[] }[];
+    contactTitle: string;
+    contactEmail: string;
+    contactWebsite: string;
   };
 };
 
@@ -96,6 +118,7 @@ export const translations: Record<Locale, Dict> = {
       services: 'Teenused',
       gallery: 'Galerii',
       ceilingTypes: 'Pinglae tüübid',
+      pricing: 'Hind',
       about: 'Meist',
       faq: 'KKK',
       contact: 'Kontakt',
@@ -267,11 +290,158 @@ export const translations: Record<Locale, Dict> = {
       hours: 'E-R 9:00 - 18:00',
       hoursNote: 'Muul ajal kokkuleppel – jäta päring teile sobival ajal.',
     },
+    pricing: {
+      title: 'Pinglae hind',
+      heroTitle: 'Kui palju pinglagi maksab?',
+      heroBody:
+        'Pinglae hind sõltub ruumi suurusest, kujust, valitud materjalist ja lisadest, näiteks LED-valgustusest. Küsi tasuta hinnapakkumist – koostame personaalse pakkumise vastavalt sinu soovidele.',
+      cta: 'Küsi tasuta hinnapakkumist',
+      factorsTitle: 'Millest pinglae hind sõltub?',
+      factors: [
+        {
+          title: 'Ruumi suurus',
+          body: 'Suurem pind tähendab rohkem materjali ja paigaldusaega.',
+        },
+        {
+          title: 'Ruumi kuju',
+          body: 'Nurgad, kaldlaed ja erilahendused mõjutavad töö mahtu.',
+        },
+        {
+          title: 'Pinglae tüüp',
+          body: 'Matt, satiin ja läikiv pinglagi võivad erineda nii välimuse kui ka hinna poolest.',
+        },
+        {
+          title: 'Valgustus',
+          body: 'LED-ribad, süvistatavad valgustid ja muud valgustuslahendused mõjutavad kogumaksumust.',
+        },
+        {
+          title: 'Lisatööd',
+          body: 'Kardinasiinid, ventilatsiooniavad ja muud erilahendused lisatakse vastavalt projektile.',
+        },
+      ],
+      processTitle: 'Kuidas hinnapakkumine käib?',
+      processItems: [
+        'Võta meiega ühendust',
+        'Kirjelda oma soove või saada ruumi mõõdud',
+        'Vajadusel lepime kokku mõõdistamise',
+        'Saad personaalse hinnapakkumise',
+      ],
+      whyTitle: 'Miks küsida personaalset pakkumist?',
+      whyBody:
+        'Iga ruum on erinev. Personaalse hinnapakkumisega saad täpse ülevaate töö maksumusest ilma kohustuseta.',
+      benefitsLabel: ['Tasuta mõõdistamine', 'Tasuta hinnapakkumine'],
+    },
     footer: {
       tagline: 'Kvaliteetsed pinglaed üle Eesti.',
       navTitle: 'Lehed',
       contactTitle: 'Kontakt',
       copyright: '© 2026 Devign OÜ. Kõik õigused kaitstud.',
+    },
+    privacyPolicy: {
+      title: 'Privaatsuspoliitika',
+      lastUpdated: 'Viimati uuendatud: 19.07.2026',
+      intro:
+        'Pinglagi (edaspidi "meie") väärtustab teie privaatsust ning töötleb isikuandmeid kooskõlas Euroopa Liidu isikuandmete kaitse üldmääruse (GDPR) ja Eesti seadustega.',
+      sections: [
+        {
+          title: '1. Vastutav töötleja',
+          paragraphs: ['Pinglagi', 'Veebileht: https://www.pinglagi.eu', 'E-post: info@pinglagi.eu'],
+          bullets: [],
+        },
+        {
+          title: '2. Milliseid andmeid kogume?',
+          paragraphs: ['Võime koguda järgmisi isikuandmeid:'],
+          bullets: [
+            'nimi;',
+            'telefoninumber;',
+            'e-posti aadress;',
+            'päringu või hinnapakkumisega seotud teave;',
+            'veebilehe kasutamise tehnilised andmed (nt IP-aadress, brauseri tüüp, seadme info ja küpsised).',
+          ],
+        },
+        {
+          title: '3. Milleks andmeid kasutame?',
+          paragraphs: ['Kasutame teie andmeid järgmistel eesmärkidel:'],
+          bullets: [
+            'hinnapakkumise koostamiseks;',
+            'teie päringutele vastamiseks;',
+            'tasuta mõõdistamise kokkuleppimiseks;',
+            'teenuse osutamiseks;',
+            'kliendisuhtluseks;',
+            'veebilehe ja teenuste arendamiseks;',
+            'reklaamikampaaniate toimivuse mõõtmiseks.',
+          ],
+        },
+        {
+          title: '4. Kuidas andmeid kogume?',
+          paragraphs: ['Andmeid võime saada:'],
+          bullets: [
+            'veebilehe kontaktivormi kaudu;',
+            'Google Ads Lead Form\'i kaudu;',
+            'telefoni või e-posti teel;',
+            'veebilehe kasutamisel küpsiste abil.',
+          ],
+        },
+        {
+          title: '5. Küpsised',
+          paragraphs: [
+            'Veebileht kasutab küpsiseid, et parandada kasutuskogemust ning analüüsida veebilehe kasutamist.',
+            'Võime kasutada järgmisi teenuseid:',
+          ],
+          bullets: ['Google Analytics;', 'Google Tag Manager;', 'Google Ads.'],
+        },
+        {
+          title: '6. Isikuandmete säilitamine',
+          paragraphs: [
+            'Säilitame isikuandmeid ainult nii kaua, kui see on vajalik päringute käsitlemiseks, teenuse osutamiseks või seadusest tulenevate kohustuste täitmiseks.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '7. Isikuandmete jagamine',
+          paragraphs: [
+            'Me ei müü ega rendi teie isikuandmeid.',
+            'Vajaduse korral võime jagada andmeid üksnes teenuse osutamiseks vajalike partneritega (näiteks veebimajutus- või IT-teenuse pakkujatega) või seadusest tuleneva kohustuse korral.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '8. Teie õigused',
+          paragraphs: ['Teil on õigus:'],
+          bullets: [
+            'küsida, milliseid andmeid teie kohta töötleme;',
+            'nõuda ebaõigete andmete parandamist;',
+            'taotleda andmete kustutamist;',
+            'piirata andmete töötlemist;',
+            'esitada vastuväiteid andmete töötlemisele;',
+            ' võtta tagasi oma nõusolek, kui töötlemine põhineb nõusolekul.',
+          ],
+        },
+        {
+          title: '9. Turvalisus',
+          paragraphs: [
+            'Rakendame mõistlikke tehnilisi ja korralduslikke meetmeid, et kaitsta teie isikuandmeid volitamata juurdepääsu, muutmise või avalikustamise eest.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '10. Privaatsuspoliitika muudatused',
+          paragraphs: [
+            'Jätame endale õiguse käesolevat privaatsuspoliitikat vajadusel uuendada. Kõik muudatused avaldatakse sellel lehel.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '11. Kontakt',
+          paragraphs: [
+            'Kui teil on küsimusi isikuandmete töötlemise kohta või soovite kasutada oma õigusi, võtke meiega ühendust:',
+          ],
+          bullets: ['E-post: info@pinglagi.eu', 'Veebileht: https://www.pinglagi.eu'],
+        },
+      ],
+      contactTitle: 'Kontakt',
+      contactEmail: 'info@pinglagi.eu',
+      contactWebsite: 'https://www.pinglagi.eu',
     },
   },
   en: {
@@ -281,6 +451,7 @@ export const translations: Record<Locale, Dict> = {
       services: 'Services',
       gallery: 'Gallery',
       ceilingTypes: 'Ceiling types',
+      pricing: 'Pricing',
       about: 'About',
       faq: 'FAQ',
       contact: 'Contact',
@@ -453,11 +624,158 @@ export const translations: Record<Locale, Dict> = {
       hoursNote:
         'Outside these hours by appointment – leave a request at a time that suits you.',
     },
+    pricing: {
+      title: 'Ceiling pricing',
+      heroTitle: 'How much does a stretch ceiling cost?',
+      heroBody:
+        "The price of a stretch ceiling depends on room size, shape, chosen material, and extras like LED lighting. Get a free quote – we'll create a personalized offer based on your wishes.",
+      cta: 'Request free quote',
+      factorsTitle: 'What affects the price?',
+      factors: [
+        {
+          title: 'Room size',
+          body: 'Larger area means more materials and installation time.',
+        },
+        {
+          title: 'Room shape',
+          body: 'Corners, sloped ceilings, and special solutions affect the work scope.',
+        },
+        {
+          title: 'Ceiling type',
+          body: 'Matte, satin, and glossy ceilings may differ in appearance and price.',
+        },
+        {
+          title: 'Lighting',
+          body: 'LED strips, recessed lights, and other solutions affect the total cost.',
+        },
+        {
+          title: 'Extra work',
+          body: 'Cornices, ventilation openings, and other solutions are added per project.',
+        },
+      ],
+      processTitle: 'How does the quoting process work?',
+      processItems: [
+        'Contact us',
+        'Describe your wishes or send room measurements',
+        'If needed, we arrange a measurement visit',
+        'You get a personalized quote',
+      ],
+      whyTitle: 'Why request a personal quote?',
+      whyBody:
+        'Every room is different. With a personalized quote, you get a clear picture of the work cost without obligation.',
+      benefitsLabel: ['Free measurement', 'Free quote'],
+    },
     footer: {
       tagline: 'Quality stretch ceilings across Estonia.',
       navTitle: 'Pages',
       contactTitle: 'Contact',
       copyright: '© 2026 Devign OÜ. All rights reserved.',
+    },
+    privacyPolicy: {
+      title: 'Privacy policy',
+      lastUpdated: 'Last updated: July 19, 2026',
+      intro:
+        'Pinglagi values your privacy and processes personal data in accordance with the General Data Protection Regulation (GDPR) and Estonian law.',
+      sections: [
+        {
+          title: '1. Data controller',
+          paragraphs: ['Pinglagi', 'Website: https://www.pinglagi.eu', 'Email: info@pinglagi.eu'],
+          bullets: [],
+        },
+        {
+          title: '2. What data do we collect?',
+          paragraphs: ['We may collect the following personal data:'],
+          bullets: [
+            'name;',
+            'phone number;',
+            'email address;',
+            'information related to your inquiry or quote request;',
+            'technical website usage data (such as IP address, browser type, device information, and cookies).',
+          ],
+        },
+        {
+          title: '3. Why do we use your data?',
+          paragraphs: ['We use your data for the following purposes:'],
+          bullets: [
+            'to prepare quotes;',
+            'to respond to your inquiries;',
+            'to arrange a free measurement;',
+            'to provide our service;',
+            'for customer communication;',
+            'to improve our website and services;',
+            'to measure advertising campaign performance.',
+          ],
+        },
+        {
+          title: '4. How do we collect data?',
+          paragraphs: ['We may receive data through:'],
+          bullets: [
+            'the website contact form;',
+            'Google Ads Lead Form;',
+            'phone or email;',
+            'cookies when you use the website.',
+          ],
+        },
+        {
+          title: '5. Cookies',
+          paragraphs: [
+            'The website uses cookies to improve user experience and analyze website usage.',
+            'We may use the following services:',
+          ],
+          bullets: ['Google Analytics;', 'Google Tag Manager;', 'Google Ads.'],
+        },
+        {
+          title: '6. Retention of personal data',
+          paragraphs: [
+            'We retain personal data only as long as necessary to process inquiries, provide services, or fulfill legal obligations.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '7. Sharing personal data',
+          paragraphs: [
+            'We do not sell or rent your personal data.',
+            'If necessary, we may share data only with partners required to provide the service (for example, web hosting or IT service providers) or where required by law.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '8. Your rights',
+          paragraphs: ['You have the right to:'],
+          bullets: [
+            'request information about the data we process about you;',
+            'request correction of inaccurate data;',
+            'request deletion of your data;',
+            'request restriction of processing;',
+            'object to processing;',
+            'withdraw your consent where processing is based on consent.',
+          ],
+        },
+        {
+          title: '9. Security',
+          paragraphs: [
+            'We apply reasonable technical and organizational measures to protect your personal data against unauthorized access, alteration, or disclosure.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '10. Changes to the privacy policy',
+          paragraphs: [
+            'We reserve the right to update this privacy policy when necessary. Any changes will be published on this page.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '11. Contact',
+          paragraphs: [
+            'If you have questions about the processing of your personal data or wish to exercise your rights, please contact us:',
+          ],
+          bullets: ['Email: info@pinglagi.eu', 'Website: https://www.pinglagi.eu'],
+        },
+      ],
+      contactTitle: 'Contact',
+      contactEmail: 'info@pinglagi.eu',
+      contactWebsite: 'https://www.pinglagi.eu',
     },
   },
   ru: {
@@ -467,6 +785,7 @@ export const translations: Record<Locale, Dict> = {
       services: 'Услуги',
       gallery: 'Галерея',
       ceilingTypes: 'Типы потолков',
+      pricing: 'Цена',
       about: 'О нас',
       faq: 'Вопросы',
       contact: 'Контакты',
@@ -639,11 +958,158 @@ export const translations: Record<Locale, Dict> = {
       hoursNote:
         'В другое время по договорённости – оставьте заявку в удобное для вас время.',
     },
+    pricing: {
+      title: 'Цена натяжного потолка',
+      heroTitle: 'Сколько стоит натяжной потолок?',
+      heroBody:
+        'Цена натяжного потолка зависит от размера помещения, его формы, выбранного материала и дополнений, например светодиодного освещения. Получите бесплатное предложение – составим персональное ценовое предложение в соответствии с вашими пожеланиями.',
+      cta: 'Получить бесплатное предложение',
+      factorsTitle: 'От чего зависит цена?',
+      factors: [
+        {
+          title: 'Размер помещения',
+          body: 'Большая площадь требует больше материалов и времени монтажа.',
+        },
+        {
+          title: 'Форма помещения',
+          body: 'Углы, скошенные потолки и специальные решения влияют на объём работ.',
+        },
+        {
+          title: 'Тип потолка',
+          body: 'Матовые, сатиновые и глянцевые потолки могут отличаться внешним видом и ценой.',
+        },
+        {
+          title: 'Освещение',
+          body: 'Светодиодные ленты, встроенные светильники и другие решения влияют на общую стоимость.',
+        },
+        {
+          title: 'Дополнительные работы',
+          body: 'Карнизы, вентиляционные отверстия и другие решения добавляются в соответствии с проектом.',
+        },
+      ],
+      processTitle: 'Как происходит процесс предложения?',
+      processItems: [
+        'Свяжитесь с нами',
+        'Опишите свои пожелания или отправьте размеры помещения',
+        'При необходимости договоримся о замере',
+        'Получите персональное ценовое предложение',
+      ],
+      whyTitle: 'Зачем запрашивать персональное предложение?',
+      whyBody:
+        'Каждое помещение уникально. Персональное предложение дает вам полное представление о стоимости работ без обязательств.',
+      benefitsLabel: ['Бесплатный замер', 'Бесплатное предложение'],
+    },
     footer: {
       tagline: 'Качественные натяжные потолки по всей Эстонии.',
       navTitle: 'Страницы',
       contactTitle: 'Контакты',
       copyright: '© 2026 Devign OÜ. Все права защищены.',
+    },
+    privacyPolicy: {
+      title: 'Политика конфиденциальности',
+      lastUpdated: 'Последнее обновление: 19.07.2026',
+      intro:
+        'Pinglagi ценит вашу конфиденциальность и обрабатывает персональные данные в соответствии с Общим регламентом по защите данных (GDPR) и законодательством Эстонии.',
+      sections: [
+        {
+          title: '1. Ответственный оператор',
+          paragraphs: ['Pinglagi', 'Веб-сайт: https://www.pinglagi.eu', 'Электронная почта: info@pinglagi.eu'],
+          bullets: [],
+        },
+        {
+          title: '2. Какие данные мы собираем?',
+          paragraphs: ['Мы можем собирать следующие персональные данные:'],
+          bullets: [
+            'имя;',
+            'номер телефона;',
+            'адрес электронной почты;',
+            'информация, связанная с вашим запросом или предложением по цене;',
+            'технические данные о пользовании сайтом (например, IP-адрес, тип браузера, информация об устройстве и cookie-файлы).',
+          ],
+        },
+        {
+          title: '3. Для каких целей мы используем данные?',
+          paragraphs: ['Мы используем ваши данные в следующих целях:'],
+          bullets: [
+            'для подготовки коммерческого предложения;',
+            'для ответа на ваши запросы;',
+            'для согласования бесплатного замера;',
+            'для оказания услуги;',
+            'для клиентской коммуникации;',
+            'для улучшения нашего сайта и услуг;',
+            'для измерения эффективности рекламных кампаний.',
+          ],
+        },
+        {
+          title: '4. Как мы собираем данные?',
+          paragraphs: ['Данные мы можем получать через:'],
+          bullets: [
+            'контактную форму на сайте;',
+            'Google Ads Lead Form;',
+            'по телефону или электронной почте;',
+            'с помощью cookie-файлов при использовании сайта.',
+          ],
+        },
+        {
+          title: '5. Cookie-файлы',
+          paragraphs: [
+            'Сайт использует cookie-файлы для улучшения пользовательского опыта и анализа использования сайта.',
+            'Мы можем использовать следующие сервисы:',
+          ],
+          bullets: ['Google Analytics;', 'Google Tag Manager;', 'Google Ads.'],
+        },
+        {
+          title: '6. Хранение персональных данных',
+          paragraphs: [
+            'Мы храним персональные данные только столько, сколько необходимо для обработки запросов, оказания услуг или выполнения юридических обязательств.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '7. Передача персональных данных',
+          paragraphs: [
+            'Мы не продаём и не сдаём в аренду ваши персональные данные.',
+            'При необходимости мы можем передавать данные только партнёрам, необходимым для оказания услуги (например, провайдерам веб-хостинга или ИТ-услуг), либо если этого требует закон.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '8. Ваши права',
+          paragraphs: ['У вас есть право:'],
+          bullets: [
+            'запрашивать, какие данные о вас мы обрабатываем;',
+            'требовать исправления неточных данных;',
+            'запрашивать удаление данных;',
+            'ограничивать обработку данных;',
+            'возражать против обработки данных;',
+            'отозвать своё согласие, если обработка основана на согласии.',
+          ],
+        },
+        {
+          title: '9. Безопасность',
+          paragraphs: [
+            'Мы применяем разумные технические и организационные меры для защиты ваших персональных данных от несанкционированного доступа, изменения или раскрытия.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '10. Изменения политики конфиденциальности',
+          paragraphs: [
+            'Мы оставляем за собой право при необходимости обновлять настоящую политику конфиденциальности. Все изменения будут опубликованы на этой странице.',
+          ],
+          bullets: [],
+        },
+        {
+          title: '11. Контакты',
+          paragraphs: [
+            'Если у вас есть вопросы об обработке персональных данных или вы хотите воспользоваться своими правами, свяжитесь с нами:',
+          ],
+          bullets: ['Электронная почта: info@pinglagi.eu', 'Веб-сайт: https://www.pinglagi.eu'],
+        },
+      ],
+      contactTitle: 'Контакты',
+      contactEmail: 'info@pinglagi.eu',
+      contactWebsite: 'https://www.pinglagi.eu',
     },
   },
 };

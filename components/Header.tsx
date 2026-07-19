@@ -24,6 +24,7 @@ import { useT } from '@/lib/useT';
 const navItems = [
   { key: 'home', href: '/' },
   { key: 'ceilingTypes', href: '/ceiling-types' },
+  { key: 'pricing', href: '/pricing' },
   { key: 'about', href: '/about' },
   { key: 'faq', href: '/faq' },
   { key: 'contact', href: '/contact' },
