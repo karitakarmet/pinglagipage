@@ -335,7 +335,7 @@ export const translations: Record<Locale, Dict> = {
       tagline: 'Kvaliteetsed pinglaed üle Eesti.',
       navTitle: 'Lehed',
       contactTitle: 'Kontakt',
-      copyright: '© 2026 Devign OÜ. Kõik õigused kaitstud.',
+      copyright: '© 2026. Kõik õigused kaitstud.',
     },
     privacyPolicy: {
       title: 'Privaatsuspoliitika',
@@ -669,7 +669,7 @@ export const translations: Record<Locale, Dict> = {
       tagline: 'Quality stretch ceilings across Estonia.',
       navTitle: 'Pages',
       contactTitle: 'Contact',
-      copyright: '© 2026 Devign OÜ. All rights reserved.',
+      copyright: '© 2026. All rights reserved.',
     },
     privacyPolicy: {
       title: 'Privacy policy',
@@ -1003,7 +1003,7 @@ export const translations: Record<Locale, Dict> = {
       tagline: 'Качественные натяжные потолки по всей Эстонии.',
       navTitle: 'Страницы',
       contactTitle: 'Контакты',
-      copyright: '© 2026 Devign OÜ. Все права защищены.',
+      copyright: '© 2026. Все права защищены.',
     },
     privacyPolicy: {
       title: 'Политика конфиденциальности',
