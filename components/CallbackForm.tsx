@@ -10,7 +10,9 @@ import {
   Alert,
   AlertIcon,
   Text,
+  Link,
 } from '@chakra-ui/react';
+import NextLink from 'next/link';
 import { useState } from 'react';
 import { useT } from '@/lib/useT';
 
@@ -152,6 +154,12 @@ export default function CallbackForm() {
 
         <Text fontSize="xs" color="ink.500" textAlign="center">
           {t.callback.privacy}
+          {' '}
+          <NextLink href="/privacy-policy" passHref legacyBehavior>
+            <Link color="brand.700" fontWeight={600}>
+              {t.privacyPolicy.title}
+            </Link>
+          </NextLink>
         </Text>
       </Stack>
     </Box>

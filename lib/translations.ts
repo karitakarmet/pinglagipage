@@ -7,6 +7,7 @@ type Dict = {
     services: string;
     gallery: string;
     ceilingTypes: string;
+    pricing: string;
     about: string;
     faq: string;
     contact: string;

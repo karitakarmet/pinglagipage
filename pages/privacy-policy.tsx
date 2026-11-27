@@ -35,7 +35,7 @@ export default function PrivacyPolicy() {
                 ))}
 
                 {section.bullets.length > 0 && (
-                  <List spacing={2} pl={6} mt={3}>
+                  <List spacing={2} pl={6} mt={3} listStyleType='disc'>
                     {section.bullets.map((bullet, bulletIndex) => (
                       <ListItem
                         key={`${section.title}-bullet-${bulletIndex}`}

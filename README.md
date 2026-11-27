@@ -30,6 +30,7 @@ Use the **EE / EN / RU** menu in the header to switch.
 | `/faq`       | Common buyer questions                   |
 | `/callback`  | Phone number form (no backend yet)       |
 | `/contact`   | Address / phone / email + callback form  |
+| `/privacy-policy`| Privacy policy in all supported languages|
 
 ## Adjusting content
 
