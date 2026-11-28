@@ -15,27 +15,27 @@ import { useT } from '@/lib/useT';
 const CEILING_TYPES = [
   {
     key: 'matte',
-    image: '/mattlagi.png',
+    image: '/mattlagi.webp',
   },
   {
     key: 'glossy',
-    image: '/glossylagi.png',
+    image: '/glossylagi.webp',
   },
   {
     key: 'satin',
-    image: '/satiinlagi.png',
+    image: '/satiinlagi.webp',
   },
   {
     key: 'photo',
-    image: '/fotolagi.png',
+    image: '/fotolagi.webp',
   },
   {
     key: 'lighting',
-    image: '/valgustusegalagi.png',
+    image: '/valgustusegalagi.webp',
   },
   {
     key: 'multilevel',
-    image: '/mitmetasandilinelagi.png',
+    image: '/mitmetasandilinelagi.webp',
   },
 ];
 

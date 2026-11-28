@@ -19,7 +19,7 @@ export default function Gallery() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.gallery.title} description={t.gallery.intro}>
+    <Layout pageTitle={t.gallery.title} description={t.gallery.intro} noindex>
       <PageHeader title={t.gallery.title} intro={t.gallery.intro} />
 
       <Container maxW="6xl" py={{ base: 12, md: 16 }}>

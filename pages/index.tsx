@@ -26,12 +26,12 @@ import {
 const advantageIcons = [FiShield, FiClock, FiDroplet, FiAward];
 
 const SERVICE_IMAGES = [
-  '/mattlagi.png',
-  '/glossylagi.png',
-  '/satiinlagi.png',
-  '/fotolagi.png',
-  '/valgustusegalagi.png',
-  '/mitmetasandilinelagi.png',
+  '/mattlagi.webp',
+  '/glossylagi.webp',
+  '/satiinlagi.webp',
+  '/fotolagi.webp',
+  '/valgustusegalagi.webp',
+  '/mitmetasandilinelagi.webp',
 ];
 
 export default function Home() {
@@ -64,7 +64,7 @@ export default function Home() {
     rgba(15,35,75,0.10) 66.5%,
     transparent 67%
   ),
-    url('/heroimage.png')
+    url('/heroimage.webp')
   `}
         backgroundSize='cover'
         backgroundPosition='center right'
