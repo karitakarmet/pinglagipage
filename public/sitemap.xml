@@ -168,4 +168,25 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/privacy-policy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/privacy-policy"/>
   </url>
+  <url>
+    <loc>https://www.pinglagi.eu/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="et" href="https://www.pinglagi.eu/gallery"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pinglagi.eu/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/gallery"/>
+  </url>
+  <url>
+    <loc>https://www.pinglagi.eu/en/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="et" href="https://www.pinglagi.eu/gallery"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pinglagi.eu/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/gallery"/>
+  </url>
+  <url>
+    <loc>https://www.pinglagi.eu/ru/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="et" href="https://www.pinglagi.eu/gallery"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pinglagi.eu/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/gallery"/>
+  </url>
 </urlset>

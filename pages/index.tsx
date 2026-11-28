@@ -113,7 +113,7 @@ export default function Home() {
                     {t.home.ctaPrimary}
                   </Button>
                 </NextLink>
-                {/* <NextLink href='/gallery' passHref legacyBehavior>
+                <NextLink href='/gallery' passHref legacyBehavior>
                   <Button
                     as='a'
                     size='lg'
@@ -124,7 +124,7 @@ export default function Home() {
                   >
                     {t.home.ctaSecondary}
                   </Button>
-                </NextLink> */}
+                </NextLink>
               </HStack>
             </Stack>
           </SimpleGrid>
