@@ -44,7 +44,7 @@ type Dict = {
     intro: string;
     items: { title: string; body: string }[];
   };
-  gallery: { title: string; intro: string; placeholder: string };
+  gallery: { title: string; intro: string; placeholder: string; items: string[] };
   about: {
     title: string;
     paragraphs: string[];
@@ -207,6 +207,13 @@ export const translations: Record<Locale, Dict> = {
       intro:
         'Valik viimaste aastate projekte – kortermajades, eramutes ja ärihoonetes üle Eesti.',
       placeholder: 'Projekt',
+      items: [
+        'Matt pinglagi disainvalgusti ja kohtvalgustitega',
+        'Matt pinglagi magamistoas',
+        'Matt pinglagi süvistatud LED-valgusliiniga',
+        'Matt pinglagi kohtvalgustitega',
+        'Pinglagi süvistatud valgustitega suures ruumis',
+      ],
     },
     about: {
       title: 'Meist',
@@ -540,6 +547,13 @@ export const translations: Record<Locale, Dict> = {
       intro:
         'A selection of recent projects – apartments, private homes and commercial buildings across Estonia.',
       placeholder: 'Project',
+      items: [
+        'Matte stretch ceiling with a designer light and spotlights',
+        'Matte stretch ceiling in a bedroom',
+        'Matte stretch ceiling with a recessed LED light line',
+        'Matte stretch ceiling with spotlights',
+        'Stretch ceiling with recessed lights in a large room',
+      ],
     },
     about: {
       title: 'About us',
@@ -874,6 +888,13 @@ export const translations: Record<Locale, Dict> = {
       intro:
         'Выборка проектов последних лет – квартиры, частные дома и коммерческие объекты по всей Эстонии.',
       placeholder: 'Проект',
+      items: [
+        'Матовый натяжной потолок с дизайнерским светильником и споты',
+        'Матовый натяжной потолок в спальне',
+        'Матовый натяжной потолок со встроенной LED-линией',
+        'Матовый натяжной потолок со светильниками',
+        'Натяжной потолок со встроенными светильниками в большой комнате',
+      ],
     },
     about: {
       title: 'О нас',
