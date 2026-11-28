@@ -15,12 +15,12 @@ import PageHeader from '@/components/PageHeader';
 import { useT } from '@/lib/useT';
 
 const SERVICE_IMAGES = [
-  '/mattlagi.png',
-  '/glossylagi.png',
-  '/satiinlagi.png',
-  '/fotolagi.png',
-  '/valgustusegalagi.png',
-  '/mitmetasandilinelagi.png',
+  '/mattlagi.webp',
+  '/glossylagi.webp',
+  '/satiinlagi.webp',
+  '/fotolagi.webp',
+  '/valgustusegalagi.webp',
+  '/mitmetasandilinelagi.webp',
 ];
 
 export default function Services() {
