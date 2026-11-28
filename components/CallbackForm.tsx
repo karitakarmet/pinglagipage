@@ -15,6 +15,7 @@ import {
 import NextLink from 'next/link';
 import { useState } from 'react';
 import { useT } from '@/lib/useT';
+import { track } from '@/lib/track';
 
 export default function CallbackForm() {
   const t = useT();
@@ -37,6 +38,7 @@ export default function CallbackForm() {
         body: JSON.stringify(form),
       });
       if (!res.ok) throw new Error();
+      track('generate_lead', { form: 'callback', page: window.location.pathname });
       setSubmitted(true);
     } catch {
       setError(true);
