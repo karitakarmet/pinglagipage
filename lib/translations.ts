@@ -47,6 +47,7 @@ type Dict = {
     faq: string;
     contact: string;
     callback: string;
+    call: string;
   };
   common: {
     requestCallback: string;
@@ -128,6 +129,9 @@ type Dict = {
     whyTitle: string;
     whyBody: string;
     benefitsLabel: string[];
+    fromTitle: string;
+    fromItems: { name: string; price: string }[];
+    fromNote: string;
   };
   footer: {
     tagline: string;
@@ -253,6 +257,7 @@ export const translations: Record<Locale, Dict> = {
       faq: 'KKK',
       contact: 'Kontakt',
       callback: 'Telli kõne',
+      call: 'Helista',
     },
     common: {
       requestCallback: 'Telli tagasihelistamine',
@@ -467,6 +472,14 @@ export const translations: Record<Locale, Dict> = {
       whyBody:
         'Iga ruum on erinev. Personaalse hinnapakkumisega saad täpse ülevaate töö maksumusest ilma kohustuseta.',
       benefitsLabel: ['Tasuta mõõdistamine', 'Tasuta hinnapakkumine'],
+      fromTitle: 'Hinnad alates',
+      fromItems: [
+        { name: 'Matt pinglagi', price: 'alates 20 €/m²' },
+        { name: 'Läikiv pinglagi', price: 'alates 22 €/m²' },
+        { name: 'Satiinpinglagi', price: 'alates 25 €/m²' },
+      ],
+      fromNote:
+        'Hinnad on ilma käibemaksuta. Täpne hind sõltub ruumist – mõõdistamine ja hinnapakkumine on tasuta. Fotopinglae, mitmetasandilise lae ja LED-valgustuse hinna arvutame vastavalt lahendusele.',
     },
     footer: {
       tagline: 'Kvaliteetsed pinglaed üle Eesti.',
@@ -687,6 +700,7 @@ export const translations: Record<Locale, Dict> = {
       faq: 'FAQ',
       contact: 'Contact',
       callback: 'Request a call',
+      call: 'Call us',
     },
     common: {
       requestCallback: 'Request a callback',
@@ -902,6 +916,14 @@ export const translations: Record<Locale, Dict> = {
       whyBody:
         'Every room is different. With a personalized quote, you get a clear picture of the work cost without obligation.',
       benefitsLabel: ['Free measurement', 'Free quote'],
+      fromTitle: 'Prices from',
+      fromItems: [
+        { name: 'Matt stretch ceiling', price: 'from €20/m²' },
+        { name: 'Glossy stretch ceiling', price: 'from €22/m²' },
+        { name: 'Satin stretch ceiling', price: 'from €25/m²' },
+      ],
+      fromNote:
+        'Prices exclude VAT. The exact price depends on the room – measurement and quote are free. Photo-print, multi-level and LED-lit ceilings are priced per project.',
     },
     footer: {
       tagline: 'Quality stretch ceilings across Estonia.',
@@ -1122,6 +1144,7 @@ export const translations: Record<Locale, Dict> = {
       faq: 'Вопросы',
       contact: 'Контакты',
       callback: 'Заказать звонок',
+      call: 'Позвонить',
     },
     common: {
       requestCallback: 'Заказать обратный звонок',
@@ -1337,6 +1360,14 @@ export const translations: Record<Locale, Dict> = {
       whyBody:
         'Каждое помещение уникально. Персональное предложение дает вам полное представление о стоимости работ без обязательств.',
       benefitsLabel: ['Бесплатный замер', 'Бесплатное предложение'],
+      fromTitle: 'Цены от',
+      fromItems: [
+        { name: 'Матовый потолок', price: 'от 20 €/м²' },
+        { name: 'Глянцевый потолок', price: 'от 22 €/м²' },
+        { name: 'Сатиновый потолок', price: 'от 25 €/м²' },
+      ],
+      fromNote:
+        'Цены указаны без НДС. Точная цена зависит от помещения – замер и расчёт стоимости бесплатны. Потолки с фотопечатью, многоуровневые и с LED-подсветкой рассчитываем индивидуально.',
     },
     footer: {
       tagline: 'Качественные натяжные потолки по всей Эстонии.',
