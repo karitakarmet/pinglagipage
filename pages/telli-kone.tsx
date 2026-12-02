@@ -102,10 +102,18 @@ export default function Callback() {
   );
 }
 
-export async function getServerSideProps() {
+// Keep the visitor's language: /ru/telli-kone -> /ru/kontakt (not the Estonian page).
+export async function getServerSideProps({
+  locale,
+  defaultLocale,
+}: {
+  locale?: string;
+  defaultLocale?: string;
+}) {
+  const prefix = locale && locale !== defaultLocale ? `/${locale}` : '';
   return {
     redirect: {
-      destination: '/kontakt',
+      destination: `${prefix}/kontakt`,
       permanent: false,
     },
   };

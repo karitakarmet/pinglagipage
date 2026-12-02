@@ -15,7 +15,7 @@ import {
   Button,
   Text,
 } from '@chakra-ui/react';
-import { FiMenu } from 'react-icons/fi';
+import { FiMenu, FiPhone } from 'react-icons/fi';
 import NextLink from 'next/link';
 import { useRouter } from 'next/router';
 import LanguageSwitcher from './LanguageSwitcher';
@@ -87,6 +87,27 @@ export default function Header() {
 
           <HStack spacing={2}>
             <LanguageSwitcher />
+            {/* Click-to-call: tracked as phone_click by the listener in _app.tsx */}
+            <IconButton
+              as='a'
+              href={`tel:${t.contact.phone.replace(/\s/g, '')}`}
+              aria-label={t.nav.call}
+              icon={<FiPhone />}
+              colorScheme='accent'
+              size='sm'
+              display={{ base: 'inline-flex', md: 'none' }}
+            />
+            <Button
+              as='a'
+              href={`tel:${t.contact.phone.replace(/\s/g, '')}`}
+              leftIcon={<FiPhone />}
+              variant='outline'
+              colorScheme='accent'
+              size='sm'
+              display={{ base: 'none', md: 'inline-flex' }}
+            >
+              {t.contact.phone}
+            </Button>
             <NextLink href='/kontakt' passHref legacyBehavior>
               <Button
                 as='a'

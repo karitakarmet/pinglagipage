@@ -25,6 +25,36 @@ export default function Pricing() {
       <PageHeader title={t.pricing.title} intro={t.pricing.heroBody} />
 
       <Container maxW='6xl' py={{ base: 12, md: 16 }}>
+        {/* Starting prices (same figures as Google Business Profile and Google Ads price assets) */}
+        <Box mb={{ base: 16, md: 20 }}>
+          <Heading as='h2' size='xl' mb={{ base: 6, md: 8 }} color='brand.700'>
+            {t.pricing.fromTitle}
+          </Heading>
+          <SimpleGrid columns={{ base: 1, md: 3 }} spacing={6} mb={6}>
+            {t.pricing.fromItems.map((item) => (
+              <VStack
+                key={item.name}
+                align='start'
+                spacing={1}
+                p={6}
+                bg='surface.raised'
+                borderRadius='lg'
+                boxShadow='sm'
+              >
+                <Text color='ink.700' fontWeight={600}>
+                  {item.name}
+                </Text>
+                <Text color='brand.700' fontSize='2xl' fontWeight={700} whiteSpace='nowrap'>
+                  {item.price}
+                </Text>
+              </VStack>
+            ))}
+          </SimpleGrid>
+          <Text color='ink.500' fontSize='sm' lineHeight='1.6'>
+            {t.pricing.fromNote}
+          </Text>
+        </Box>
+
         {/* Pricing Factors Section */}
         <Box mb={{ base: 16, md: 20 }}>
           <Heading as='h2' size='xl' mb={{ base: 8, md: 10 }} color='brand.700'>
