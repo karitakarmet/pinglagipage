@@ -43,7 +43,7 @@ export default function Contact() {
   ];
 
   return (
-    <Layout pageTitle={t.contact.title} description={t.contact.intro}>
+    <Layout metaTitle={t.seo.contact.title} description={t.seo.contact.description}>
       <PageHeader title={t.contact.title} intro={t.contact.intro} />
 
       <Container maxW='6xl' py={{ base: 12, md: 16 }}>

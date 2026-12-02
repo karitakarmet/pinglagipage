@@ -21,7 +21,7 @@ export default function FAQ() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.faq.title}>
+    <Layout metaTitle={t.seo.faq.title} description={t.seo.faq.description}>
       <PageHeader title={t.faq.title} />
 
       <Container maxW='3xl' py={{ base: 12, md: 16 }}>
@@ -69,7 +69,7 @@ export default function FAQ() {
           <Text color='whiteAlpha.800' mb={6}>
             {t.home.ctaBannerBody}
           </Text>
-          <NextLink href='/contact' passHref legacyBehavior>
+          <NextLink href='/kontakt' passHref legacyBehavior>
             <Button
               as='a'
               colorScheme='accent'

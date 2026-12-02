@@ -2,6 +2,12 @@ export const SITE_URL = 'https://www.pinglagi.eu';
 export const LOCALES = ['et', 'en', 'ru'] as const;
 export const DEFAULT_LOCALE = 'et';
 
+// City landing pages (pages/pinglaed-*.tsx).
+export const CITY_PATHS = {
+  tallinn: '/pinglaed-tallinnas',
+  haapsalu: '/pinglaed-haapsalus',
+} as const;
+
 const OG_LOCALE: Record<string, string> = { et: 'et_EE', en: 'en_GB', ru: 'ru_RU' };
 
 // Absolute URL of a path in a given locale (default locale has no prefix).

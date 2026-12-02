@@ -38,7 +38,7 @@ export default function Home() {
   const t = useT();
 
   return (
-    <Layout description={t.home.heroSubtitle}>
+    <Layout metaTitle={t.seo.home.title} description={t.seo.home.description}>
       <Box
         bg='brand.700'
         color='white'
@@ -103,7 +103,7 @@ export default function Home() {
                 {t.home.heroSubtitle}
               </Text>
               <HStack spacing={4} flexWrap='wrap'>
-                <NextLink href='/contact' passHref legacyBehavior>
+                <NextLink href='/kontakt' passHref legacyBehavior>
                   <Button
                     as='a'
                     colorScheme='accent'
@@ -113,7 +113,7 @@ export default function Home() {
                     {t.home.ctaPrimary}
                   </Button>
                 </NextLink>
-                <NextLink href='/gallery' passHref legacyBehavior>
+                <NextLink href='/meie-tood' passHref legacyBehavior>
                   <Button
                     as='a'
                     size='lg'
@@ -266,7 +266,7 @@ export default function Home() {
           ))}
         </SimpleGrid>
         <Box textAlign='center' mt={10}>
-          <NextLink href='/services' passHref legacyBehavior>
+          <NextLink href='/teenused' passHref legacyBehavior>
             <Button
               as='a'
               variant='outline'
@@ -287,7 +287,7 @@ export default function Home() {
           <Text fontSize='lg' color='whiteAlpha.800' mb={8}>
             {t.home.ctaBannerBody}
           </Text>
-          <NextLink href='/contact' passHref legacyBehavior>
+          <NextLink href='/kontakt' passHref legacyBehavior>
             <Button
               as='a'
               colorScheme='accent'

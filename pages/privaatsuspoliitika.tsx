@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.privacyPolicy.title} description={t.privacyPolicy.intro}>
+    <Layout metaTitle={t.seo.privacy.title} description={t.seo.privacy.description}>
       <PageHeader title={t.privacyPolicy.title} intro={t.privacyPolicy.lastUpdated} />
 
       <Container maxW='4xl' py={{ base: 12, md: 16 }}>

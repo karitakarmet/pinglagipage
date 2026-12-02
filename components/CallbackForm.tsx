@@ -157,7 +157,7 @@ export default function CallbackForm() {
         <Text fontSize="xs" color="ink.500" textAlign="center">
           {t.callback.privacy}
           {' '}
-          <NextLink href="/privacy-policy" passHref legacyBehavior>
+          <NextLink href="/privaatsuspoliitika" passHref legacyBehavior>
             <Link color="brand.700" fontWeight={600}>
               {t.privacyPolicy.title}
             </Link>

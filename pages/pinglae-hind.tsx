@@ -21,7 +21,7 @@ export default function Pricing() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.pricing.title} description={t.pricing.heroBody}>
+    <Layout metaTitle={t.seo.pricing.title} description={t.seo.pricing.description}>
       <PageHeader title={t.pricing.title} intro={t.pricing.heroBody} />
 
       <Container maxW='6xl' py={{ base: 12, md: 16 }}>
@@ -138,7 +138,7 @@ export default function Pricing() {
                 <Text fontSize='md' color='ink.700' mb={6} lineHeight='1.6'>
                   {t.home.ctaBannerBody}
                 </Text>
-                <NextLink href='/ceiling-types' passHref legacyBehavior>
+                <NextLink href='/pinglae-tuubid' passHref legacyBehavior>
                   <Button
                     as='a'
                     colorScheme='accent'

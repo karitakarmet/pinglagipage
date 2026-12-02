@@ -10,7 +10,7 @@ export default function About() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.about.title} description={t.about.paragraphs[0]}>
+    <Layout metaTitle={t.seo.about.title} description={t.seo.about.description}>
       <PageHeader title={t.about.title} />
 
       <Container maxW="4xl" py={{ base: 12, md: 16 }}>

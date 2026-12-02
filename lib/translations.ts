@@ -1,7 +1,42 @@
 export type Locale = 'et' | 'en' | 'ru';
 
+export type SeoPage =
+  | 'home'
+  | 'ceilingTypes'
+  | 'pricing'
+  | 'services'
+  | 'about'
+  | 'faq'
+  | 'gallery'
+  | 'contact'
+  | 'callback'
+  | 'privacy'
+  | 'tallinn'
+  | 'haapsalu';
+
+export type City = {
+  name: string;
+  navLabel: string;
+  title: string;
+  intro: string;
+  paragraphs: string[];
+  galleryTitle: string;
+  photos: string[];
+};
+
 type Dict = {
   brand: string;
+  seo: Record<SeoPage, { title: string; description: string }>;
+  cities: {
+    areasTitle: string;
+    otherAreas: string;
+    pricingLink: string;
+    ctaTitle: string;
+    ctaBody: string;
+    serviceName: string;
+    tallinn: City;
+    haapsalu: City;
+  };
   nav: {
     home: string;
     services: string;
@@ -114,6 +149,100 @@ type Dict = {
 export const translations: Record<Locale, Dict> = {
   et: {
     brand: 'Pinglagi',
+    seo: {
+      home: {
+        title: 'Pinglaed Tallinnas ja üle Eesti – paigaldus ja hind | Pinglagi',
+        description: 'Pinglagede paigaldus Tallinnas, Haapsalus ja üle Eesti. 15-aastane garantii materjalile, tolmuvaba paigaldus enamasti ühe päevaga. Küsi tasuta pakkumist.',
+      },
+      ceilingTypes: {
+        title: 'Pinglae tüübid: matt, läikiv, satiin ja fotolagi | Pinglagi',
+        description: 'Võrdle pinglae tüüpe: mattlagi, läikiv lagi, satiinlagi, fototrükk, valgustusega ja mitmetasandiline lagi. Aitame valida ruumi sobiva lahenduse.',
+      },
+      pricing: {
+        title: 'Pinglae hind – millest see sõltub? | Pinglagi',
+        description: 'Pinglae hind sõltub ruumi suurusest, kujust, materjalist ja valgustusest. Küsi tasuta mõõdistamist ja personaalset hinnapakkumist ilma kohustuseta.',
+      },
+      services: {
+        title: 'Pinglagede paigaldus ja teenused | Pinglagi',
+        description: 'Paigaldame matt-, läikivaid ja satiinlagesid, fototrükiga ning LED-valgustusega pinglagesid. Kirjalik garantii ja tasuta garantiiülevaatus.',
+      },
+      about: {
+        title: 'Meist – sertifitseeritud pinglagede paigaldajad | Pinglagi',
+        description: 'Pinglagi on sertifitseeritud pinglagede paigaldajate meeskond, kes pakub kvaliteetseid laelahendusi Tallinnas, Haapsalus ja üle Eesti.',
+      },
+      faq: {
+        title: 'Pinglaed: korduma kippuvad küsimused | Pinglagi',
+        description: 'Kui kaua pinglae paigaldus kestab, kas see tolmab, mis saab veeuputuse korral ja milline on garantii? Vastused pinglagede kohta ühest kohast.',
+      },
+      gallery: {
+        title: 'Meie tööd – paigaldatud pinglaed fotodel | Pinglagi',
+        description: 'Fotod meie paigaldatud pinglagedest korterites, eramutes ja ärihoonetes – matt-pinglaed, LED-valgusliinid ja kohtvalgustid.',
+      },
+      contact: {
+        title: 'Kontakt – küsi pinglae hinnapakkumist | Pinglagi',
+        description: 'Helista +372 5805 1866 või kirjuta info@pinglagi.eu. Tasuta mõõdistamine ja hinnapakkumine Tallinnas, Haapsalus ja üle Eesti. E–R 9–18.',
+      },
+      callback: {
+        title: 'Telli tagasihelistamine | Pinglagi',
+        description: 'Jäta oma telefoninumber ja helistame tagasi 30 minuti jooksul tööpäeviti 9–18. Räägime läbi sinu soovid ja anname hinnapakkumise.',
+      },
+      privacy: {
+        title: 'Privaatsuspoliitika | Pinglagi',
+        description: 'Kuidas Pinglagi kogub, kasutab ja kaitseb sinu isikuandmeid.',
+      },
+      tallinn: {
+        title: 'Pinglaed Tallinnas – paigaldus ja hind | Pinglagi',
+        description: 'Pinglagede paigaldus Tallinnas: matt-pinglaed, süvistatud LED-valgusliinid ja kohtvalgustid. Tasuta mõõdistamine ja 15-aastane garantii materjalile.',
+      },
+      haapsalu: {
+        title: 'Pinglaed Haapsalus – paigaldus ja hind | Pinglagi',
+        description: 'Pinglagede paigaldus Haapsalus ja ümbruses: matt-pinglaed, disainvalgustid ja kohtvalgustid. Tasuta mõõdistamine ja 15-aastane garantii materjalile.',
+      },
+    },
+    cities: {
+      areasTitle: 'Piirkonnad',
+      otherAreas: 'Paigaldame pinglagesid ka mujal Eestis – küsi julgelt.',
+      pricingLink: 'Millest pinglae hind sõltub?',
+      ctaTitle: 'Küsi tasuta hinnapakkumist',
+      ctaBody: 'Mõõdistame ruumi tasuta ja anname täpse pakkumise ilma kohustuseta.',
+      serviceName: 'Pinglagede paigaldus',
+      tallinn: {
+        name: 'Tallinn',
+        navLabel: 'Pinglaed Tallinnas',
+        title: 'Pinglaed Tallinnas',
+        intro: 'Paigaldame pinglagesid Tallinna korteritesse, eramutesse ja ärihoonetesse. Tasuta mõõdistamine, kirjalik garantii ja tolmuvaba paigaldus – enamasti ühe tööpäevaga.',
+        paragraphs: [
+          'Tallinnas teeme nii klassikalisi matt-pinglagesid kui ka moodsaid lahendusi süvistatud LED-valgusliinidega. Valgusliin paigaldatakse lae sisse samasse tasapinda, nii et lagi jääb puhas ja minimalistlik.',
+          'Pinglagi peidab vana lae ebatasasused ja juhtmed, ei ima niiskust ning peab vastu kuni 100 liitrit vett ruutmeetri kohta – hea kaitse ülemise naabri lekke vastu. Mööblit ei ole vaja välja viia.',
+          'Hind sõltub ruumi suurusest, kujust, materjalist ja valgustusest. Mõõdistame ruumi tasuta ja anname täpse pakkumise.',
+        ],
+        galleryTitle: 'Meie tööd Tallinnas',
+        photos: [
+          'Matt pinglagi süvistatud LED-valgusliiniga elutoas',
+          'Ristkülikukujuline valgusliin matt-pinglaes',
+          'Süvistatud valgusliin magamistoa laes',
+        ],
+      },
+      haapsalu: {
+        name: 'Haapsalu',
+        navLabel: 'Pinglaed Haapsalus',
+        title: 'Pinglaed Haapsalus',
+        intro: 'Paigaldame pinglagesid Haapsalus ja ümbruses – korteritesse, eramutesse ja ärihoonetesse. Tasuta mõõdistamine, kirjalik garantii ja tolmuvaba paigaldus.',
+        paragraphs: [
+          'Haapsalus oleme paigaldanud matt-pinglagesid elutubadesse, magamistubadesse ja koridoridesse – koos disainvalgustite, pinnapealsete kohtvalgustite ja süvistatud valgustitega.',
+          'Pinglagi peidab vana lae ebatasasused ja juhtmed, ei ima niiskust ning peab vastu kuni 100 liitrit vett ruutmeetri kohta. Paigaldus on praktiliselt tolmuvaba ja mööblit ei ole vaja välja viia.',
+          'Hind sõltub ruumi suurusest, kujust, materjalist ja valgustusest. Mõõdistame ruumi tasuta ja anname täpse pakkumise.',
+        ],
+        galleryTitle: 'Meie tööd Haapsalus',
+        photos: [
+          'Matt pinglagi disainvalgusti ja kohtvalgustitega',
+          'Matt pinglagi tumeda aktsentseinaga toas',
+          'Pinnapealsed kohtvalgustid matt-pinglaes',
+          'Kohtvalgustid ja peidetud kardinasiin',
+          'Süvistatud valgustitega pinglagi suures ruumis',
+        ],
+      },
+    },
     nav: {
       home: 'Avaleht',
       services: 'Teenused',
@@ -454,6 +583,100 @@ export const translations: Record<Locale, Dict> = {
   },
   en: {
     brand: 'Pinglagi',
+    seo: {
+      home: {
+        title: 'Stretch ceilings in Tallinn and across Estonia | Pinglagi',
+        description: 'Stretch ceiling installation in Tallinn, Haapsalu and across Estonia. 15-year material warranty, dust-free installation usually in one day. Free quote.',
+      },
+      ceilingTypes: {
+        title: 'Stretch ceiling types: matte, gloss, satin, print | Pinglagi',
+        description: 'Compare stretch ceiling types: matte, gloss, satin, printed, illuminated and multi-level ceilings. We help you choose the right one for your room.',
+      },
+      pricing: {
+        title: 'Stretch ceiling prices – what affects the cost? | Pinglagi',
+        description: 'The price of a stretch ceiling depends on room size, shape, material and lighting. Ask for a free measurement and a personal quote with no obligation.',
+      },
+      services: {
+        title: 'Stretch ceiling installation and services | Pinglagi',
+        description: 'We install matte, gloss and satin stretch ceilings, printed ceilings and ceilings with LED lighting. Written warranty and free warranty inspection.',
+      },
+      about: {
+        title: 'About us – certified stretch ceiling installers | Pinglagi',
+        description: 'Pinglagi is a team of certified stretch ceiling installers offering quality ceilings in Tallinn, Haapsalu and across Estonia.',
+      },
+      faq: {
+        title: 'Stretch ceilings: frequently asked questions | Pinglagi',
+        description: 'How long does installation take, is it dusty, what happens in a flood and what is the warranty? Answers about stretch ceilings in one place.',
+      },
+      gallery: {
+        title: 'Our work – installed stretch ceilings | Pinglagi',
+        description: 'Photos of stretch ceilings we have installed in apartments, houses and commercial buildings – matte ceilings, LED light lines and spotlights.',
+      },
+      contact: {
+        title: 'Contact – get a stretch ceiling quote | Pinglagi',
+        description: 'Call +372 5805 1866 or email info@pinglagi.eu. Free measurement and quote in Tallinn, Haapsalu and across Estonia. Mon–Fri 9–18.',
+      },
+      callback: {
+        title: 'Request a callback | Pinglagi',
+        description: 'Leave your phone number and we will call you back within 30 minutes on weekdays 9–18 to discuss your ceiling and give you a quote.',
+      },
+      privacy: {
+        title: 'Privacy policy | Pinglagi',
+        description: 'How Pinglagi collects, uses and protects your personal data.',
+      },
+      tallinn: {
+        title: 'Stretch ceilings in Tallinn – installation and price | Pinglagi',
+        description: 'Stretch ceiling installation in Tallinn: matte ceilings, recessed LED light lines and spotlights. Free measurement and a 15-year material warranty.',
+      },
+      haapsalu: {
+        title: 'Stretch ceilings in Haapsalu – installation and price | Pinglagi',
+        description: 'Stretch ceiling installation in Haapsalu and the surrounding area: matte ceilings, designer lights and spotlights. Free measurement, 15-year warranty.',
+      },
+    },
+    cities: {
+      areasTitle: 'Areas',
+      otherAreas: 'We also install stretch ceilings elsewhere in Estonia – just ask.',
+      pricingLink: 'What affects the price?',
+      ctaTitle: 'Get a free quote',
+      ctaBody: 'We measure your room for free and give you an exact quote with no obligation.',
+      serviceName: 'Stretch ceiling installation',
+      tallinn: {
+        name: 'Tallinn',
+        navLabel: 'Stretch ceilings in Tallinn',
+        title: 'Stretch ceilings in Tallinn',
+        intro: 'We install stretch ceilings in apartments, houses and commercial buildings in Tallinn. Free measurement, written warranty and dust-free installation – usually in one working day.',
+        paragraphs: [
+          'In Tallinn we install classic matte stretch ceilings as well as modern designs with recessed LED light lines. The light line sits flush inside the ceiling, so the ceiling stays clean and minimal.',
+          'A stretch ceiling hides an uneven old ceiling and wiring, does not absorb moisture and holds up to 100 litres of water per square metre – good protection against a leak from upstairs. You do not need to move your furniture out.',
+          'The price depends on the size and shape of the room, the material and the lighting. We measure the room for free and give you an exact quote.',
+        ],
+        galleryTitle: 'Our work in Tallinn',
+        photos: [
+          'Matte stretch ceiling with a recessed LED light line in a living room',
+          'Rectangular light line in a matte stretch ceiling',
+          'Recessed light line in a bedroom ceiling',
+        ],
+      },
+      haapsalu: {
+        name: 'Haapsalu',
+        navLabel: 'Stretch ceilings in Haapsalu',
+        title: 'Stretch ceilings in Haapsalu',
+        intro: 'We install stretch ceilings in Haapsalu and the surrounding area – in apartments, houses and commercial buildings. Free measurement, written warranty and dust-free installation.',
+        paragraphs: [
+          'In Haapsalu we have installed matte stretch ceilings in living rooms, bedrooms and hallways – with designer lights, surface-mounted spotlights and recessed lights.',
+          'A stretch ceiling hides an uneven old ceiling and wiring, does not absorb moisture and holds up to 100 litres of water per square metre. Installation is practically dust-free and you do not need to move your furniture out.',
+          'The price depends on the size and shape of the room, the material and the lighting. We measure the room for free and give you an exact quote.',
+        ],
+        galleryTitle: 'Our work in Haapsalu',
+        photos: [
+          'Matte stretch ceiling with a designer light and spotlights',
+          'Matte stretch ceiling in a room with a dark accent wall',
+          'Surface-mounted spotlights in a matte stretch ceiling',
+          'Spotlights and a hidden curtain track',
+          'Stretch ceiling with recessed lights in a large room',
+        ],
+      },
+    },
     nav: {
       home: 'Home',
       services: 'Services',
@@ -795,6 +1018,100 @@ export const translations: Record<Locale, Dict> = {
   },
   ru: {
     brand: 'Pinglagi',
+    seo: {
+      home: {
+        title: 'Натяжные потолки в Таллинне и по всей Эстонии | Pinglagi',
+        description: 'Установка натяжных потолков в Таллинне, Хаапсалу и по всей Эстонии. Гарантия на материал 15 лет, монтаж без пыли обычно за один день. Бесплатный расчёт.',
+      },
+      ceilingTypes: {
+        title: 'Виды натяжных потолков: матовый, глянцевый, сатин | Pinglagi',
+        description: 'Сравните виды натяжных потолков: матовый, глянцевый, сатиновый, с фотопечатью, с подсветкой и многоуровневый. Поможем выбрать решение для вашей комнаты.',
+      },
+      pricing: {
+        title: 'Цена натяжного потолка – от чего она зависит? | Pinglagi',
+        description: 'Цена натяжного потолка зависит от площади и формы комнаты, материала и освещения. Бесплатный замер и индивидуальное предложение без обязательств.',
+      },
+      services: {
+        title: 'Установка натяжных потолков и услуги | Pinglagi',
+        description: 'Устанавливаем матовые, глянцевые и сатиновые натяжные потолки, потолки с фотопечатью и LED-подсветкой. Письменная гарантия и бесплатный гарантийный осмотр.',
+      },
+      about: {
+        title: 'О нас – сертифицированные монтажники натяжных потолков | Pinglagi',
+        description: 'Pinglagi – команда сертифицированных монтажников натяжных потолков в Таллинне, Хаапсалу и по всей Эстонии.',
+      },
+      faq: {
+        title: 'Натяжные потолки: частые вопросы | Pinglagi',
+        description: 'Сколько длится монтаж, бывает ли пыль, что будет при затоплении и какая гарантия? Ответы на вопросы о натяжных потолках в одном месте.',
+      },
+      gallery: {
+        title: 'Наши работы – натяжные потолки на фото | Pinglagi',
+        description: 'Фото установленных нами натяжных потолков в квартирах, частных домах и коммерческих помещениях – матовые потолки, LED-линии и точечные светильники.',
+      },
+      contact: {
+        title: 'Контакты – узнать цену натяжного потолка | Pinglagi',
+        description: 'Звоните +372 5805 1866 или пишите на info@pinglagi.eu. Бесплатный замер и расчёт в Таллинне, Хаапсалу и по всей Эстонии. Пн–Пт 9–18.',
+      },
+      callback: {
+        title: 'Заказать обратный звонок | Pinglagi',
+        description: 'Оставьте номер телефона, и мы перезвоним в течение 30 минут в рабочие дни с 9 до 18, обсудим ваш потолок и рассчитаем цену.',
+      },
+      privacy: {
+        title: 'Политика конфиденциальности | Pinglagi',
+        description: 'Как Pinglagi собирает, использует и защищает ваши персональные данные.',
+      },
+      tallinn: {
+        title: 'Натяжные потолки в Таллинне – установка и цена | Pinglagi',
+        description: 'Установка натяжных потолков в Таллинне: матовые потолки, встроенные LED-линии и точечные светильники. Бесплатный замер и гарантия на материал 15 лет.',
+      },
+      haapsalu: {
+        title: 'Натяжные потолки в Хаапсалу – установка и цена | Pinglagi',
+        description: 'Установка натяжных потолков в Хаапсалу и окрестностях: матовые потолки, дизайнерские и точечные светильники. Бесплатный замер, гарантия 15 лет.',
+      },
+    },
+    cities: {
+      areasTitle: 'Регионы',
+      otherAreas: 'Устанавливаем натяжные потолки и в других городах Эстонии – спрашивайте.',
+      pricingLink: 'От чего зависит цена?',
+      ctaTitle: 'Бесплатный расчёт цены',
+      ctaBody: 'Бесплатно замерим комнату и подготовим точное предложение без обязательств.',
+      serviceName: 'Установка натяжных потолков',
+      tallinn: {
+        name: 'Таллинн',
+        navLabel: 'Натяжные потолки в Таллинне',
+        title: 'Натяжные потолки в Таллинне',
+        intro: 'Устанавливаем натяжные потолки в квартирах, частных домах и коммерческих помещениях Таллинна. Бесплатный замер, письменная гарантия и монтаж без пыли – обычно за один рабочий день.',
+        paragraphs: [
+          'В Таллинне мы делаем как классические матовые натяжные потолки, так и современные решения со встроенными LED-линиями. Световая линия монтируется заподлицо с потолком, поэтому потолок остаётся чистым и минималистичным.',
+          'Натяжной потолок скрывает неровности старого потолка и провода, не впитывает влагу и выдерживает до 100 литров воды на квадратный метр – хорошая защита от протечки сверху. Мебель выносить не нужно.',
+          'Цена зависит от площади и формы комнаты, материала и освещения. Мы бесплатно замерим комнату и подготовим точное предложение.',
+        ],
+        galleryTitle: 'Наши работы в Таллинне',
+        photos: [
+          'Матовый натяжной потолок со встроенной LED-линией в гостиной',
+          'Прямоугольная световая линия в матовом натяжном потолке',
+          'Встроенная световая линия в потолке спальни',
+        ],
+      },
+      haapsalu: {
+        name: 'Хаапсалу',
+        navLabel: 'Натяжные потолки в Хаапсалу',
+        title: 'Натяжные потолки в Хаапсалу',
+        intro: 'Устанавливаем натяжные потолки в Хаапсалу и окрестностях – в квартирах, частных домах и коммерческих помещениях. Бесплатный замер, письменная гарантия и монтаж без пыли.',
+        paragraphs: [
+          'В Хаапсалу мы установили матовые натяжные потолки в гостиных, спальнях и коридорах – с дизайнерскими светильниками, накладными точечными и встроенными светильниками.',
+          'Натяжной потолок скрывает неровности старого потолка и провода, не впитывает влагу и выдерживает до 100 литров воды на квадратный метр. Монтаж практически без пыли, мебель выносить не нужно.',
+          'Цена зависит от площади и формы комнаты, материала и освещения. Мы бесплатно замерим комнату и подготовим точное предложение.',
+        ],
+        galleryTitle: 'Наши работы в Хаапсалу',
+        photos: [
+          'Матовый натяжной потолок с дизайнерским светильником и точечными светильниками',
+          'Матовый натяжной потолок в комнате с тёмной акцентной стеной',
+          'Накладные точечные светильники в матовом натяжном потолке',
+          'Точечные светильники и скрытый карниз для штор',
+          'Натяжной потолок со встроенными светильниками в большой комнате',
+        ],
+      },
+    },
     nav: {
       home: 'Главная',
       services: 'Услуги',

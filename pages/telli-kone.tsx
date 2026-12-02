@@ -18,7 +18,7 @@ export default function Callback() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.callback.title} description={t.callback.intro}>
+    <Layout metaTitle={t.seo.callback.title} description={t.seo.callback.description}>
       <PageHeader title={t.callback.title} intro={t.callback.intro} />
 
       <Container maxW='5xl' py={{ base: 12, md: 16 }}>
@@ -105,7 +105,7 @@ export default function Callback() {
 export async function getServerSideProps() {
   return {
     redirect: {
-      destination: '/contact',
+      destination: '/kontakt',
       permanent: false,
     },
   };
