@@ -44,7 +44,7 @@ export default function CeilingTypes() {
   const services = t.services.items;
 
   return (
-    <Layout pageTitle={t.home.typesTitle} description={t.services.intro}>
+    <Layout metaTitle={t.seo.ceilingTypes.title} description={t.seo.ceilingTypes.description}>
       <PageHeader title={t.home.typesTitle} intro={t.services.intro} />
 
       <Container maxW='6xl' py={{ base: 12, md: 16 }}>

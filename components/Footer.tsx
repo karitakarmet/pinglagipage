@@ -9,13 +9,14 @@ import {
 } from '@chakra-ui/react';
 import NextLink from 'next/link';
 import { useT } from '@/lib/useT';
+import { CITY_PATHS } from '@/lib/site';
 
 const navItems = [
-  { key: 'about', href: '/about' },
-  { key: 'ceilingTypes', href: '/ceiling-types' },
-  { key: 'pricing', href: '/pricing' },
-  { key: 'faq', href: '/faq' },
-  { key: 'contact', href: '/contact' },
+  { key: 'about', href: '/meist' },
+  { key: 'ceilingTypes', href: '/pinglae-tuubid' },
+  { key: 'pricing', href: '/pinglae-hind' },
+  { key: 'faq', href: '/kkk' },
+  { key: 'contact', href: '/kontakt' },
 ] as const;
 
 export default function Footer() {
@@ -24,7 +25,7 @@ export default function Footer() {
   return (
     <Box as='footer' bg='brand.700' color='whiteAlpha.900' mt={20}>
       <Container maxW='6xl' py={12}>
-        <SimpleGrid columns={{ base: 1, md: 3 }} spacing={10}>
+        <SimpleGrid columns={{ base: 1, sm: 2, md: 4 }} spacing={10}>
           <Stack spacing={3}>
             <Heading as='div' size='md' color='white'>
               {t.brand}
@@ -55,11 +56,30 @@ export default function Footer() {
                 </Link>
               </NextLink>
             ))}
-            <NextLink href='/privacy-policy' passHref legacyBehavior>
+            <NextLink href='/privaatsuspoliitika' passHref legacyBehavior>
               <Link color='whiteAlpha.800' fontSize='sm' _hover={{ color: 'accent.300' }}>
                 {t.privacyPolicy.title}
               </Link>
             </NextLink>
+          </Stack>
+
+          <Stack spacing={3}>
+            <Heading
+              as='h4'
+              size='sm'
+              color='white'
+              textTransform='uppercase'
+              letterSpacing='0.08em'
+            >
+              {t.cities.areasTitle}
+            </Heading>
+            {(Object.keys(CITY_PATHS) as (keyof typeof CITY_PATHS)[]).map((city) => (
+              <NextLink key={city} href={CITY_PATHS[city]} passHref legacyBehavior>
+                <Link color='whiteAlpha.800' fontSize='sm' _hover={{ color: 'accent.300' }}>
+                  {t.cities[city].navLabel}
+                </Link>
+              </NextLink>
+            ))}
           </Stack>
 
           <Stack spacing={3}>

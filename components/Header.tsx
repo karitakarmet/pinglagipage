@@ -23,11 +23,11 @@ import { useT } from '@/lib/useT';
 
 const navItems = [
   { key: 'home', href: '/' },
-  { key: 'ceilingTypes', href: '/ceiling-types' },
-  { key: 'pricing', href: '/pricing' },
-  { key: 'about', href: '/about' },
-  { key: 'faq', href: '/faq' },
-  { key: 'contact', href: '/contact' },
+  { key: 'ceilingTypes', href: '/pinglae-tuubid' },
+  { key: 'pricing', href: '/pinglae-hind' },
+  { key: 'about', href: '/meist' },
+  { key: 'faq', href: '/kkk' },
+  { key: 'contact', href: '/kontakt' },
 ] as const;
 
 export default function Header() {
@@ -87,7 +87,7 @@ export default function Header() {
 
           <HStack spacing={2}>
             <LanguageSwitcher />
-            <NextLink href='/contact' passHref legacyBehavior>
+            <NextLink href='/kontakt' passHref legacyBehavior>
               <Button
                 as='a'
                 colorScheme='accent'
@@ -134,7 +134,7 @@ export default function Header() {
                   </Button>
                 </NextLink>
               ))}
-              <NextLink href='/contact' passHref legacyBehavior>
+              <NextLink href='/kontakt' passHref legacyBehavior>
                 <Button as='a' colorScheme='accent' mt={4} onClick={onClose}>
                   {t.nav.callback}
                 </Button>

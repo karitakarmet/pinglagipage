@@ -27,7 +27,7 @@ export default function Services() {
   const t = useT();
 
   return (
-    <Layout pageTitle={t.services.title} description={t.services.intro}>
+    <Layout metaTitle={t.seo.services.title} description={t.seo.services.description}>
       <PageHeader title={t.services.title} intro={t.services.intro} />
 
       <Container maxW='6xl' py={{ base: 12, md: 16 }}>
@@ -92,7 +92,7 @@ export default function Services() {
           <Text color='ink.700' fontSize='lg' mb={6}>
             {t.home.ctaBannerBody}
           </Text>
-          <NextLink href='/contact' passHref legacyBehavior>
+          <NextLink href='/kontakt' passHref legacyBehavior>
             <Button
               as='a'
               colorScheme='accent'
