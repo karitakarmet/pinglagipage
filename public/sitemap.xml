@@ -231,4 +231,25 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/privaatsuspoliitika"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/privaatsuspoliitika"/>
   </url>
+  <url>
+    <loc>https://www.pinglagi.eu/pinglagi-vs-ripplagi</loc>
+    <xhtml:link rel="alternate" hreflang="et" href="https://www.pinglagi.eu/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pinglagi.eu/en/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/pinglagi-vs-ripplagi"/>
+  </url>
+  <url>
+    <loc>https://www.pinglagi.eu/en/pinglagi-vs-ripplagi</loc>
+    <xhtml:link rel="alternate" hreflang="et" href="https://www.pinglagi.eu/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pinglagi.eu/en/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/pinglagi-vs-ripplagi"/>
+  </url>
+  <url>
+    <loc>https://www.pinglagi.eu/ru/pinglagi-vs-ripplagi</loc>
+    <xhtml:link rel="alternate" hreflang="et" href="https://www.pinglagi.eu/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pinglagi.eu/en/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.pinglagi.eu/ru/pinglagi-vs-ripplagi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pinglagi.eu/pinglagi-vs-ripplagi"/>
+  </url>
 </urlset>

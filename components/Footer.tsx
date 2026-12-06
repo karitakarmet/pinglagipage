@@ -8,6 +8,7 @@ import {
   Heading,
 } from '@chakra-ui/react';
 import NextLink from 'next/link';
+import { useRouter } from 'next/router';
 import { useT } from '@/lib/useT';
 import { CITY_PATHS } from '@/lib/site';
 
@@ -19,8 +20,16 @@ const navItems = [
   { key: 'contact', href: '/kontakt' },
 ] as const;
 
+// Footer link to the stretch vs suspended ceiling article (pages/pinglagi-vs-ripplagi.tsx).
+const ARTICLE_LABEL: Record<string, string> = {
+  et: 'Pinglagi või ripplagi?',
+  ru: 'Натяжной или подвесной потолок?',
+  en: 'Stretch vs suspended ceiling',
+};
+
 export default function Footer() {
   const t = useT();
+  const { locale = 'et' } = useRouter();
 
   return (
     <Box as='footer' bg='brand.700' color='whiteAlpha.900' mt={20}>
@@ -56,6 +65,11 @@ export default function Footer() {
                 </Link>
               </NextLink>
             ))}
+            <NextLink href='/pinglagi-vs-ripplagi' passHref legacyBehavior>
+              <Link color='whiteAlpha.800' fontSize='sm' _hover={{ color: 'accent.300' }}>
+                {ARTICLE_LABEL[locale] ?? ARTICLE_LABEL.et}
+              </Link>
+            </NextLink>
             <NextLink href='/privaatsuspoliitika' passHref legacyBehavior>
               <Link color='whiteAlpha.800' fontSize='sm' _hover={{ color: 'accent.300' }}>
                 {t.privacyPolicy.title}
