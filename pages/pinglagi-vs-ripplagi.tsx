@@ -61,20 +61,20 @@ const CONTENT: Record<string, Content> = {
     tableTitle: 'Lühivõrdlus',
     tableHead: ['', 'Pinglagi', 'Ripplagi'],
     table: [
-      ['Paigaldus', 'Tavaliselt ühe päevaga', 'Mitu päeva (karkass, plaadid, pahteldus, värvimine)'],
-      ['Tolm ja praht', 'Minimaalse tolmuga, mööblit ei pea välja tõstma', 'Lõikamine ja lihvimine tekitavad tolmu'],
-      ['Ruumi kõrgus', 'Võtab vaid paar sentimeetrit (valgustitega veidi rohkem)', 'Karkass võtab tavaliselt rohkem kõrgust'],
-      ['Pind', 'Ühtlane, ilma vuukide ja pragudeta', 'Plaadivuugid või pahteldatud õmblused, võivad aja jooksul praguneda'],
-      ['Niiskus', 'PVC-lagi sobib vannituppa ja kööki', 'Vajab niiskuskindlaid plaate ja hoolikat viimistlust'],
+      ['Paigaldus', 'Tavaliselt ühe päevaga', 'Lakke riputatakse metallkarkass, plaadid asetatakse sisse ja lõigatakse servades mõõtu'],
+      ['Tolm ja praht', 'Minimaalse tolmuga, mööblit ei pea välja tõstma', 'Riputite puurimine ja plaatide lõikamine tekitavad tolmu'],
+      ['Ruumi kõrgus', 'Võtab vaid paar sentimeetrit (valgustitega veidi rohkem)', 'Karkass ja riputid võtavad tavaliselt rohkem kõrgust'],
+      ['Välimus', 'Ühtlane pind, ilma vuukide ja nähtava karkassita', 'Nähtav karkass ja plaadivuugid – pigem kontori ilme'],
+      ['Niiskus', 'PVC-lagi sobib vannituppa ja kööki', 'Tavalised plaadid võivad niiskusest kaarduda või plekiliseks minna; märgadesse ruumidesse on vaja eriplaate'],
       ['Värvus aja jooksul', 'Ei kolletu, püsib aastaid samasugune', 'Kipub aja jooksul kolletuma'],
-      ['Hooldus', 'Minimaalne: ei vaja värvimist, puhastatakse niiske lapiga', 'Vajab aja jooksul ülevärvimist'],
+      ['Hooldus', 'Minimaalne: puhastatakse niiske lapiga', 'Määrdunud või kolletunud plaadid tuleb välja vahetada'],
       ['Ligipääs lae taha', 'Piiratud, läbi teenindusluukide või valgustiavade', 'Moodulplaate saab eemaldada'],
     ],
     sections: [
       {
         h: 'Paigaldus ühe päevaga ja minimaalse tolmuga',
         p: [
-          'Ripplae tegemine tähendab karkassi ehitamist, plaatide lõikamist, pahteldamist, lihvimist ja värvimist – see võtab mitu päeva ja tekitab palju tolmu. Pinglagi kinnitatakse seinte äärde paigaldatud profiilile ja kile pingutatakse soojendades. Enamik ruume saab valmis ühe päevaga ning mööblit ei pea välja tõstma.',
+          'Ripplae jaoks riputatakse lakke metallkarkass, mille vahele asetatakse plaadid; riputite jaoks tuleb puurida ja servaplaadid mõõtu lõigata. Pinglagi kinnitatakse seinte äärde paigaldatud profiilile ja kile pingutatakse soojendades. Enamik ruume saab valmis ühe päevaga, töö käib minimaalse tolmuga ning mööblit ei pea välja tõstma.',
         ],
       },
       {
@@ -84,21 +84,21 @@ const CONTENT: Record<string, Content> = {
         ],
       },
       {
-        h: 'Ühtlane pind, mis ei pragune',
+        h: 'Ühtlane pind ilma nähtava karkassita',
         p: [
-          'Pinglael pole vuuke ega pahteldatud õmblusi, mis aja jooksul praguneda võiksid. Pind jääb aastateks ühtlaseks, ei kolletu ja seda ei pea üle värvima. Valida saab matt, satiin- või läikiva pinna, fotopinglae ja LED-valgustusega lahenduste vahel.',
+          'Ripplael jäävad näha karkassi profiilid ja plaatidevahelised vuugid, mis annavad ruumile pigem kontori ilme. Pinglagi on ühtlane pind ilma vuukideta, see ei kolletu ja püsib aastaid samasugune. Valida saab matt, satiin- või läikiva pinna, fotopinglae ja LED-valgustusega lahenduste vahel.',
         ],
       },
       {
         h: 'Sobib ka vannituppa ja kööki',
         p: [
-          'PVC-kilest pinglagi ei karda niiskust ega auru, seega sobib see hästi vannituppa, sauna eesruumi ja kööki. Ka naabrite väiksema veeavarii korral võib PVC-lagi vee kinni hoida, kuni see spetsialisti abil ära lastakse.',
+          'PVC-kilest pinglagi ei karda niiskust ega auru, seega sobib see hästi vannituppa, sauna eesruumi ja kööki. Tavalised ripplae plaadid võivad niiskuse käes kaarduda või plekiliseks minna. Naabrite väiksema veeavarii korral võib PVC-lagi vee kinni hoida, kuni see spetsialisti abil ära lastakse.',
         ],
       },
       {
         h: 'Hind',
         p: [
-          'Meie pinglae hinnad algavad 20 €/m² + KM (matt), läikiv alates 22 €/m² ja satiin alates 25 €/m². Täpne hind sõltub ruumi suurusest, kujust ja valgustusest. Ripplae puhul lisanduvad tihti pahteldamise ja värvimise kulud ning mitu tööpäeva, nii et lõpphind on sageli lähemal, kui esmapilgul tundub.',
+          'Meie pinglae hinnad algavad 20 €/m² + KM (matt), läikiv alates 22 €/m² ja satiin alates 25 €/m². Täpne hind sõltub ruumi suurusest, kujust ja valgustusest. Suurtel kontoripindadel võib lihtne ripplagi ruutmeetri kohta soodsam olla, kuid kodus on pinglae välimus ja vastupidavus selgelt teisel tasemel. Küsi tasuta hinnapakkumist ja võrdle.',
         ],
       },
     ],
@@ -111,7 +111,7 @@ const CONTENT: Record<string, Content> = {
     faq: [
       {
         q: 'Kas pinglagi on kallim kui ripplagi?',
-        a: 'Mitte tingimata. Pinglagi maksab meil alates 20 €/m² + KM. Ripplae puhul lisanduvad sageli pahteldamise, lihvimise ja värvimise kulud ning mitu tööpäeva. Küsi tasuta hinnapakkumist, et võrrelda oma ruumi täpset hinda.',
+        a: 'Oleneb ruumist. Suurtel kontoripindadel võib lihtne ripplagi olla ruutmeetri kohta soodsam. Kodus valitakse pinglagi tavaliselt selle pärast, et see on ühtlane, ei kolletu ja vajab minimaalset hooldust. Pinglagi maksab meil alates 20 €/m² + KM – küsi tasuta hinnapakkumist oma ruumi jaoks.',
       },
       {
         q: 'Kas pinglagi sobib vannituppa?',
@@ -141,20 +141,20 @@ const CONTENT: Record<string, Content> = {
     tableTitle: 'Краткое сравнение',
     tableHead: ['', 'Натяжной потолок', 'Подвесной потолок'],
     table: [
-      ['Монтаж', 'Обычно за один день', 'Несколько дней (каркас, плиты, шпаклёвка, покраска)'],
-      ['Пыль и мусор', 'Минимум пыли, мебель выносить не нужно', 'Резка и шлифовка дают много пыли'],
-      ['Высота помещения', 'Всего несколько сантиметров (со светильниками чуть больше)', 'Каркас обычно забирает больше высоты'],
-      ['Поверхность', 'Ровная, без швов и трещин', 'Швы между плитами или зашпаклёванные стыки, со временем могут трескаться'],
-      ['Влажность', 'ПВХ-потолок подходит для ванной и кухни', 'Нужны влагостойкие плиты и аккуратная отделка'],
+      ['Монтаж', 'Обычно за один день', 'К потолку подвешивается металлический каркас, в него укладываются плиты, крайние подрезаются по размеру'],
+      ['Пыль и мусор', 'Минимум пыли, мебель выносить не нужно', 'Сверление под подвесы и резка плит дают пыль'],
+      ['Высота помещения', 'Всего несколько сантиметров (со светильниками чуть больше)', 'Каркас и подвесы обычно забирают больше высоты'],
+      ['Внешний вид', 'Ровная поверхность без швов и видимого каркаса', 'Видимый каркас и швы между плитами – скорее офисный вид'],
+      ['Влажность', 'ПВХ-потолок подходит для ванной и кухни', 'Обычные плиты от влаги могут деформироваться или покрыться пятнами; для влажных помещений нужны специальные плиты'],
       ['Цвет со временем', 'Не желтеет, годами остаётся как новый', 'Со временем желтеет'],
-      ['Уход', 'Минимальный: не нужно красить, протирается влажной тряпкой', 'Со временем нужно перекрашивать'],
+      ['Уход', 'Минимальный: протирается влажной тряпкой', 'Загрязнённые или пожелтевшие плиты нужно заменять'],
       ['Доступ за потолок', 'Ограниченный, через сервисные люки или отверстия светильников', 'Модульные плиты можно снять'],
     ],
     sections: [
       {
         h: 'Монтаж за один день и с минимумом пыли',
         p: [
-          'Подвесной потолок – это каркас, резка плит, шпаклёвка, шлифовка и покраска: несколько дней работы и много пыли. Натяжной потолок крепится к профилю по периметру стен, а полотно натягивается с подогревом. Большинство помещений готовы за один день, мебель выносить не нужно.',
+          'Для подвесного потолка к перекрытию подвешивается металлический каркас, в который укладываются плиты; нужно сверлить под подвесы и подрезать крайние плиты. Натяжной потолок крепится к профилю по периметру стен, а полотно натягивается с подогревом. Большинство помещений готовы за один день, с минимумом пыли, мебель выносить не нужно.',
         ],
       },
       {
@@ -164,21 +164,21 @@ const CONTENT: Record<string, Content> = {
         ],
       },
       {
-        h: 'Ровная поверхность без трещин',
+        h: 'Ровная поверхность без видимого каркаса',
         p: [
-          'У натяжного потолка нет швов и зашпаклёванных стыков, которые со временем трескаются. Поверхность остаётся ровной годами, не желтеет, и её не нужно перекрашивать. На выбор – матовый, сатиновый или глянцевый потолок, фотопечать и решения с LED-подсветкой.',
+          'У подвесного потолка остаются видны профили каркаса и швы между плитами – это скорее офисный вид. Натяжной потолок – ровная поверхность без швов, он не желтеет и годами остаётся как новый. На выбор – матовый, сатиновый или глянцевый потолок, фотопечать и решения с LED-подсветкой.',
         ],
       },
       {
         h: 'Подходит для ванной и кухни',
         p: [
-          'Потолок из ПВХ-плёнки не боится влаги и пара, поэтому хорошо подходит для ванной и кухни. При небольшом затоплении сверху ПВХ-потолок может удержать воду, пока специалист её не сольёт.',
+          'Потолок из ПВХ-плёнки не боится влаги и пара, поэтому хорошо подходит для ванной и кухни. Обычные плиты подвесного потолка от влаги могут деформироваться или покрыться пятнами. При небольшом затоплении сверху ПВХ-потолок может удержать воду, пока специалист её не сольёт.',
         ],
       },
       {
         h: 'Цена',
         p: [
-          'Наши натяжные потолки – от 20 €/м² + НДС (матовый), глянцевый от 22 €/м², сатиновый от 25 €/м². Точная цена зависит от размера и формы помещения и освещения. У подвесного потолка часто добавляются шпаклёвка, покраска и несколько рабочих дней, поэтому итоговая цена нередко ближе, чем кажется.',
+          'Наши натяжные потолки – от 20 €/м² + НДС (матовый), глянцевый от 22 €/м², сатиновый от 25 €/м². Точная цена зависит от размера и формы помещения и освещения. В больших офисах простой подвесной потолок может быть дешевле за квадратный метр, но дома натяжной потолок заметно выигрывает по внешнему виду и долговечности. Запросите бесплатный расчёт и сравните.',
         ],
       },
     ],
@@ -191,7 +191,7 @@ const CONTENT: Record<string, Content> = {
     faq: [
       {
         q: 'Натяжной потолок дороже подвесного?',
-        a: 'Не обязательно. У нас натяжной потолок от 20 €/м² + НДС. К подвесному потолку часто добавляются шпаклёвка, шлифовка, покраска и несколько рабочих дней. Запросите бесплатный расчёт для вашего помещения.',
+        a: 'Зависит от помещения. В больших офисах простой подвесной потолок может быть дешевле за квадратный метр. Дома натяжной потолок обычно выбирают за ровную поверхность без швов, то, что он не желтеет и почти не требует ухода. У нас натяжной потолок от 20 €/м² + НДС – запросите бесплатный расчёт для вашего помещения.',
       },
       {
         q: 'Подходит ли натяжной потолок для ванной?',
@@ -221,20 +221,20 @@ const CONTENT: Record<string, Content> = {
     tableTitle: 'Quick comparison',
     tableHead: ['', 'Stretch ceiling', 'Suspended ceiling'],
     table: [
-      ['Installation', 'Usually one day', 'Several days (frame, boards, filling, painting)'],
-      ['Dust and mess', 'Minimal dust, furniture can stay', 'Cutting and sanding create dust'],
-      ['Room height', 'Only a few centimetres (a bit more with lights)', 'The frame usually takes more height'],
-      ['Surface', 'Seamless, no cracks', 'Board joints or filled seams that can crack over time'],
-      ['Moisture', 'PVC ceilings suit bathrooms and kitchens', 'Needs moisture-resistant boards and careful finishing'],
+      ['Installation', 'Usually one day', 'A metal grid is hung from the ceiling, panels are laid in and edge panels cut to size'],
+      ['Dust and mess', 'Minimal dust, furniture can stay', 'Drilling for hangers and cutting panels create dust'],
+      ['Room height', 'Only a few centimetres (a bit more with lights)', 'The grid and hangers usually take more height'],
+      ['Look', 'Smooth surface with no joints or visible grid', 'Visible grid and panel joints – more of an office look'],
+      ['Moisture', 'PVC ceilings suit bathrooms and kitchens', 'Standard panels can sag or stain from moisture; wet rooms need special panels'],
       ['Colour over time', 'Does not yellow, stays the same for years', 'Tends to yellow over time'],
-      ['Upkeep', 'Minimal: no painting, wipe with a damp cloth', 'Needs repainting over time'],
+      ['Upkeep', 'Minimal: wipe with a damp cloth', 'Dirty or yellowed panels need replacing'],
       ['Access above', 'Limited, through service hatches or light openings', 'Modular tiles can be removed'],
     ],
     sections: [
       {
         h: 'Installed in one day, with minimal dust',
         p: [
-          'A suspended ceiling means building a frame, cutting boards, filling, sanding and painting – several days of work and a lot of dust. A stretch ceiling is fixed to a profile along the walls and the membrane is tensioned with heat. Most rooms are finished in one day and furniture can stay in place.',
+          'A suspended ceiling means hanging a metal grid from the ceiling and laying panels into it, drilling for the hangers and cutting the edge panels to size. A stretch ceiling is fixed to a profile along the walls and the membrane is tensioned with heat. Most rooms are finished in one day with minimal dust, and furniture can stay in place.',
         ],
       },
       {
@@ -244,21 +244,21 @@ const CONTENT: Record<string, Content> = {
         ],
       },
       {
-        h: 'A seamless surface that does not crack',
+        h: 'A smooth surface with no visible grid',
         p: [
-          'A stretch ceiling has no joints or filled seams that crack over time, it does not yellow, and it never needs repainting. Choose matte, satin or gloss, a printed ceiling or LED lighting.',
+          'A suspended ceiling leaves the grid profiles and panel joints visible, which gives a room more of an office look. A stretch ceiling is a smooth surface without joints; it does not yellow and stays the same for years. Choose matte, satin or gloss, a printed ceiling or LED lighting.',
         ],
       },
       {
         h: 'Suitable for bathrooms and kitchens',
         p: [
-          'A PVC stretch ceiling is not affected by moisture or steam. In a small leak from upstairs, a PVC ceiling can hold the water until a specialist drains it.',
+          'A PVC stretch ceiling is not affected by moisture or steam. Standard suspended ceiling panels can sag or stain in damp conditions. In a small leak from upstairs, a PVC ceiling can hold the water until a specialist drains it.',
         ],
       },
       {
         h: 'Price',
         p: [
-          'Our stretch ceilings start from €20/m² + VAT (matte), gloss from €22/m² and satin from €25/m². The exact price depends on the room size, shape and lighting. A suspended ceiling often adds filling, painting and several working days, so the final price is often closer than it first seems.',
+          'Our stretch ceilings start from €20/m² + VAT (matte), gloss from €22/m² and satin from €25/m². The exact price depends on the room size, shape and lighting. In large offices a basic suspended ceiling can be cheaper per square metre, but at home a stretch ceiling clearly wins on looks and durability. Ask for a free quote and compare.',
         ],
       },
     ],
@@ -271,7 +271,7 @@ const CONTENT: Record<string, Content> = {
     faq: [
       {
         q: 'Is a stretch ceiling more expensive than a suspended ceiling?',
-        a: 'Not necessarily. Our stretch ceilings start from €20/m² + VAT. A suspended ceiling often adds filling, sanding, painting and several working days. Ask for a free quote for your room.',
+        a: 'It depends on the room. In large offices a basic suspended ceiling can be cheaper per square metre. At home people usually choose a stretch ceiling because it is seamless, does not yellow and needs minimal upkeep. Our stretch ceilings start from €20/m² + VAT – ask for a free quote for your room.',
       },
       { q: 'Can a stretch ceiling go in a bathroom?', a: 'Yes, PVC stretch ceilings are moisture-resistant and suit bathrooms and kitchens.' },
       {
