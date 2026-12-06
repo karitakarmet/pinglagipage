@@ -156,7 +156,7 @@ export const translations: Record<Locale, Dict> = {
     seo: {
       home: {
         title: 'Pinglaed Tallinnas ja üle Eesti – paigaldus ja hind | Pinglagi',
-        description: 'Pinglagede paigaldus Tallinnas, Haapsalus ja üle Eesti. 15-aastane garantii materjalile, tolmuvaba paigaldus enamasti ühe päevaga. Küsi tasuta pakkumist.',
+        description: 'Pinglagede paigaldus Tallinnas, Haapsalus ja üle Eesti. 15-aastane garantii materjalile, minimaalse tolmuga paigaldus enamasti ühe päevaga. Küsi tasuta pakkumist.',
       },
       ceilingTypes: {
         title: 'Pinglae tüübid: matt, läikiv, satiin ja fotolagi | Pinglagi',
@@ -214,7 +214,7 @@ export const translations: Record<Locale, Dict> = {
         name: 'Tallinn',
         navLabel: 'Pinglaed Tallinnas',
         title: 'Pinglaed Tallinnas',
-        intro: 'Paigaldame pinglagesid Tallinna korteritesse, eramutesse ja ärihoonetesse. Tasuta mõõdistamine, kirjalik garantii ja tolmuvaba paigaldus – enamasti ühe tööpäevaga.',
+        intro: 'Paigaldame pinglagesid Tallinna korteritesse, eramutesse ja ärihoonetesse. Tasuta mõõdistamine, kirjalik garantii ja minimaalse tolmuga paigaldus – enamasti ühe tööpäevaga.',
         paragraphs: [
           'Tallinnas teeme nii klassikalisi matt-pinglagesid kui ka moodsaid lahendusi süvistatud LED-valgusliinidega. Valgusliin paigaldatakse lae sisse samasse tasapinda, nii et lagi jääb puhas ja minimalistlik.',
           'Pinglagi peidab vana lae ebatasasused ja juhtmed, ei ima niiskust ning peab vastu kuni 100 liitrit vett ruutmeetri kohta – hea kaitse ülemise naabri lekke vastu. Mööblit ei ole vaja välja viia.',
@@ -231,10 +231,10 @@ export const translations: Record<Locale, Dict> = {
         name: 'Haapsalu',
         navLabel: 'Pinglaed Haapsalus',
         title: 'Pinglaed Haapsalus',
-        intro: 'Paigaldame pinglagesid Haapsalus ja ümbruses – korteritesse, eramutesse ja ärihoonetesse. Tasuta mõõdistamine, kirjalik garantii ja tolmuvaba paigaldus.',
+        intro: 'Paigaldame pinglagesid Haapsalus ja ümbruses – korteritesse, eramutesse ja ärihoonetesse. Tasuta mõõdistamine, kirjalik garantii ja minimaalse tolmuga paigaldus.',
         paragraphs: [
           'Haapsalus oleme paigaldanud matt-pinglagesid elutubadesse, magamistubadesse ja koridoridesse – koos disainvalgustite, pinnapealsete kohtvalgustite ja süvistatud valgustitega.',
-          'Pinglagi peidab vana lae ebatasasused ja juhtmed, ei ima niiskust ning peab vastu kuni 100 liitrit vett ruutmeetri kohta. Paigaldus on praktiliselt tolmuvaba ja mööblit ei ole vaja välja viia.',
+          'Pinglagi peidab vana lae ebatasasused ja juhtmed, ei ima niiskust ning peab vastu kuni 100 liitrit vett ruutmeetri kohta. Paigaldus käib minimaalse tolmuga ja mööblit ei ole vaja välja viia.',
           'Hind sõltub ruumi suurusest, kujust, materjalist ja valgustusest. Mõõdistame ruumi tasuta ja anname täpse pakkumise.',
         ],
         galleryTitle: 'Meie tööd Haapsalus',
@@ -279,8 +279,8 @@ export const translations: Record<Locale, Dict> = {
       statsLabel3: 'a. garantii materjalile',
       introTitle: 'Mis on pinglagi?',
       introBody:
-        'Pinglagi on kaasaegne laelahendus, mis kombineerib esteetika ja vastupidavuse. Õhuke PVC- või kangast valmistatud kile pingutatakse spetsiaalse alumiiniumprofiili sisse, varjates kõik laetaseme ebatasasused ühe tööpäevaga – ilma tolmu ja koristamiseta.',
-      benefits: ['1 päev', 'Kirjalik garantii', 'Tolmuvaba', 'EU sertifikaat'],
+        'Pinglagi on kaasaegne laelahendus, mis kombineerib esteetika ja vastupidavuse. Õhuke PVC- või kangast valmistatud kile pingutatakse spetsiaalse alumiiniumprofiili sisse, varjates kõik laetaseme ebatasasused ühe tööpäevaga ja minimaalse tolmuga.',
+      benefits: ['1 päev', 'Kirjalik garantii', 'Minimaalne tolm', 'EU sertifikaat'],
       advantagesTitle: 'Miks valida Pinglagi?',
       advantages: [
         {
@@ -381,7 +381,7 @@ export const translations: Record<Locale, Dict> = {
         },
         {
           q: 'Kas paigaldus jätab tolmu maha?',
-          a: 'Ei. Pinglae paigaldamine on praktiliselt tolmuvaba – mööblit ei ole vaja välja viia.',
+          a: 'Väga vähe. Pinglae paigaldus käib minimaalse tolmuga – mööblit ei ole vaja välja viia.',
         },
         {
           q: 'Kuidas käitub pinglagi veeuputuse korral?',
@@ -599,7 +599,7 @@ export const translations: Record<Locale, Dict> = {
     seo: {
       home: {
         title: 'Stretch ceilings in Tallinn and across Estonia | Pinglagi',
-        description: 'Stretch ceiling installation in Tallinn, Haapsalu and across Estonia. 15-year material warranty, dust-free installation usually in one day. Free quote.',
+        description: 'Stretch ceiling installation in Tallinn, Haapsalu and across Estonia. 15-year material warranty, minimal-dust installation usually in one day. Free quote.',
       },
       ceilingTypes: {
         title: 'Stretch ceiling types: matte, gloss, satin, print | Pinglagi',
@@ -657,7 +657,7 @@ export const translations: Record<Locale, Dict> = {
         name: 'Tallinn',
         navLabel: 'Stretch ceilings in Tallinn',
         title: 'Stretch ceilings in Tallinn',
-        intro: 'We install stretch ceilings in apartments, houses and commercial buildings in Tallinn. Free measurement, written warranty and dust-free installation – usually in one working day.',
+        intro: 'We install stretch ceilings in apartments, houses and commercial buildings in Tallinn. Free measurement, written warranty and installation with minimal dust – usually in one working day.',
         paragraphs: [
           'In Tallinn we install classic matte stretch ceilings as well as modern designs with recessed LED light lines. The light line sits flush inside the ceiling, so the ceiling stays clean and minimal.',
           'A stretch ceiling hides an uneven old ceiling and wiring, does not absorb moisture and holds up to 100 litres of water per square metre – good protection against a leak from upstairs. You do not need to move your furniture out.',
@@ -674,10 +674,10 @@ export const translations: Record<Locale, Dict> = {
         name: 'Haapsalu',
         navLabel: 'Stretch ceilings in Haapsalu',
         title: 'Stretch ceilings in Haapsalu',
-        intro: 'We install stretch ceilings in Haapsalu and the surrounding area – in apartments, houses and commercial buildings. Free measurement, written warranty and dust-free installation.',
+        intro: 'We install stretch ceilings in Haapsalu and the surrounding area – in apartments, houses and commercial buildings. Free measurement, written warranty and installation with minimal dust.',
         paragraphs: [
           'In Haapsalu we have installed matte stretch ceilings in living rooms, bedrooms and hallways – with designer lights, surface-mounted spotlights and recessed lights.',
-          'A stretch ceiling hides an uneven old ceiling and wiring, does not absorb moisture and holds up to 100 litres of water per square metre. Installation is practically dust-free and you do not need to move your furniture out.',
+          'A stretch ceiling hides an uneven old ceiling and wiring, does not absorb moisture and holds up to 100 litres of water per square metre. Installation creates minimal dust and you do not need to move your furniture out.',
           'The price depends on the size and shape of the room, the material and the lighting. We measure the room for free and give you an exact quote.',
         ],
         galleryTitle: 'Our work in Haapsalu',
@@ -722,8 +722,8 @@ export const translations: Record<Locale, Dict> = {
       statsLabel3: 'yr material warranty',
       introTitle: 'What is a stretch ceiling?',
       introBody:
-        'A stretch ceiling is a modern ceiling solution that combines aesthetics with durability. A thin PVC or fabric membrane is tensioned into a special aluminium profile, hiding all ceiling imperfections in a single working day – without dust or cleanup.',
-      benefits: ['One day', 'Written warranty', 'Dust-free', 'EU certificate'],
+        'A stretch ceiling is a modern ceiling solution that combines aesthetics with durability. A thin PVC or fabric membrane is tensioned into a special aluminium profile, hiding all ceiling imperfections in a single working day, with minimal dust and little cleanup.',
+      benefits: ['One day', 'Written warranty', 'Minimal dust', 'EU certificate'],
       advantagesTitle: 'Why choose Pinglagi?',
       advantages: [
         {
@@ -824,7 +824,7 @@ export const translations: Record<Locale, Dict> = {
         },
         {
           q: 'Does installation leave dust?',
-          a: "No. The installation is virtually dust-free – you don't need to move furniture.",
+          a: "Very little. The installation creates minimal dust – you don't need to move furniture.",
         },
         {
           q: 'What happens if water leaks through from above?',
@@ -1043,7 +1043,7 @@ export const translations: Record<Locale, Dict> = {
     seo: {
       home: {
         title: 'Натяжные потолки в Таллинне и по всей Эстонии | Pinglagi',
-        description: 'Установка натяжных потолков в Таллинне, Хаапсалу и по всей Эстонии. Гарантия на материал 15 лет, монтаж без пыли обычно за один день. Бесплатный расчёт.',
+        description: 'Установка натяжных потолков в Таллинне, Хаапсалу и по всей Эстонии. Гарантия на материал 15 лет, монтаж с минимумом пыли обычно за один день. Бесплатный расчёт.',
       },
       ceilingTypes: {
         title: 'Виды натяжных потолков: матовый, глянцевый, сатин | Pinglagi',
@@ -1101,7 +1101,7 @@ export const translations: Record<Locale, Dict> = {
         name: 'Таллинн',
         navLabel: 'Натяжные потолки в Таллинне',
         title: 'Натяжные потолки в Таллинне',
-        intro: 'Устанавливаем натяжные потолки в квартирах, частных домах и коммерческих помещениях Таллинна. Бесплатный замер, письменная гарантия и монтаж без пыли – обычно за один рабочий день.',
+        intro: 'Устанавливаем натяжные потолки в квартирах, частных домах и коммерческих помещениях Таллинна. Бесплатный замер, письменная гарантия и монтаж с минимумом пыли – обычно за один рабочий день.',
         paragraphs: [
           'В Таллинне мы делаем как классические матовые натяжные потолки, так и современные решения со встроенными LED-линиями. Световая линия монтируется заподлицо с потолком, поэтому потолок остаётся чистым и минималистичным.',
           'Натяжной потолок скрывает неровности старого потолка и провода, не впитывает влагу и выдерживает до 100 литров воды на квадратный метр – хорошая защита от протечки сверху. Мебель выносить не нужно.',
@@ -1118,10 +1118,10 @@ export const translations: Record<Locale, Dict> = {
         name: 'Хаапсалу',
         navLabel: 'Натяжные потолки в Хаапсалу',
         title: 'Натяжные потолки в Хаапсалу',
-        intro: 'Устанавливаем натяжные потолки в Хаапсалу и окрестностях – в квартирах, частных домах и коммерческих помещениях. Бесплатный замер, письменная гарантия и монтаж без пыли.',
+        intro: 'Устанавливаем натяжные потолки в Хаапсалу и окрестностях – в квартирах, частных домах и коммерческих помещениях. Бесплатный замер, письменная гарантия и монтаж с минимумом пыли.',
         paragraphs: [
           'В Хаапсалу мы установили матовые натяжные потолки в гостиных, спальнях и коридорах – с дизайнерскими светильниками, накладными точечными и встроенными светильниками.',
-          'Натяжной потолок скрывает неровности старого потолка и провода, не впитывает влагу и выдерживает до 100 литров воды на квадратный метр. Монтаж практически без пыли, мебель выносить не нужно.',
+          'Натяжной потолок скрывает неровности старого потолка и провода, не впитывает влагу и выдерживает до 100 литров воды на квадратный метр. Монтаж проходит с минимумом пыли, мебель выносить не нужно.',
           'Цена зависит от площади и формы комнаты, материала и освещения. Мы бесплатно замерим комнату и подготовим точное предложение.',
         ],
         galleryTitle: 'Наши работы в Хаапсалу',
@@ -1166,8 +1166,8 @@ export const translations: Record<Locale, Dict> = {
       statsLabel3: 'лет гарантии на материалы',
       introTitle: 'Что такое натяжной потолок?',
       introBody:
-        'Натяжной потолок – современное решение, сочетающее эстетику и долговечность. Тонкая ПВХ- или тканевая плёнка натягивается в специальный алюминиевый профиль, скрывая все неровности потолка за один рабочий день – без пыли и уборки.',
-      benefits: ['1 день', 'Письменная гарантия', 'Без пыли', 'Сертификат ЕС'],
+        'Натяжной потолок – современное решение, сочетающее эстетику и долговечность. Тонкая ПВХ- или тканевая плёнка натягивается в специальный алюминиевый профиль, скрывая все неровности потолка за один рабочий день – с минимумом пыли и уборки.',
+      benefits: ['1 день', 'Письменная гарантия', 'Минимум пыли', 'Сертификат ЕС'],
       advantagesTitle: 'Почему Pinglagi?',
       advantages: [
         {
@@ -1268,7 +1268,7 @@ export const translations: Record<Locale, Dict> = {
         },
         {
           q: 'Остаётся ли пыль после монтажа?',
-          a: 'Нет. Монтаж практически без пыли – мебель выносить не нужно.',
+          a: 'Совсем немного. Монтаж проходит с минимумом пыли – мебель выносить не нужно.',
         },
         {
           q: 'Что будет, если сверху прольётся вода?',
