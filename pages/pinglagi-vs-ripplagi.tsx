@@ -62,7 +62,7 @@ const CONTENT: Record<string, Content> = {
     tableHead: ['', 'Pinglagi', 'Ripplagi'],
     table: [
       ['Paigaldus', 'Tavaliselt ühe päevaga', 'Mitu päeva (karkass, plaadid, pahteldus, värvimine)'],
-      ['Tolm ja praht', 'Tolmuvaba, mööblit ei pea välja tõstma', 'Lõikamine ja lihvimine tekitavad tolmu'],
+      ['Tolm ja praht', 'Minimaalse tolmuga, mööblit ei pea välja tõstma', 'Lõikamine ja lihvimine tekitavad tolmu'],
       ['Ruumi kõrgus', 'Võtab vaid paar sentimeetrit (valgustitega veidi rohkem)', 'Karkass võtab tavaliselt rohkem kõrgust'],
       ['Pind', 'Ühtlane, ilma vuukide ja pragudeta', 'Plaadivuugid või pahteldatud õmblused, võivad aja jooksul praguneda'],
       ['Niiskus', 'PVC-lagi sobib vannituppa ja kööki', 'Vajab niiskuskindlaid plaate ja hoolikat viimistlust'],
@@ -72,7 +72,7 @@ const CONTENT: Record<string, Content> = {
     ],
     sections: [
       {
-        h: 'Paigaldus ühe päevaga ja ilma tolmuta',
+        h: 'Paigaldus ühe päevaga ja minimaalse tolmuga',
         p: [
           'Ripplae tegemine tähendab karkassi ehitamist, plaatide lõikamist, pahteldamist, lihvimist ja värvimist – see võtab mitu päeva ja tekitab palju tolmu. Pinglagi kinnitatakse seinte äärde paigaldatud profiilile ja kile pingutatakse soojendades. Enamik ruume saab valmis ühe päevaga ning mööblit ei pea välja tõstma.',
         ],
@@ -142,7 +142,7 @@ const CONTENT: Record<string, Content> = {
     tableHead: ['', 'Натяжной потолок', 'Подвесной потолок'],
     table: [
       ['Монтаж', 'Обычно за один день', 'Несколько дней (каркас, плиты, шпаклёвка, покраска)'],
-      ['Пыль и мусор', 'Без пыли, мебель выносить не нужно', 'Резка и шлифовка дают много пыли'],
+      ['Пыль и мусор', 'Минимум пыли, мебель выносить не нужно', 'Резка и шлифовка дают много пыли'],
       ['Высота помещения', 'Всего несколько сантиметров (со светильниками чуть больше)', 'Каркас обычно забирает больше высоты'],
       ['Поверхность', 'Ровная, без швов и трещин', 'Швы между плитами или зашпаклёванные стыки, со временем могут трескаться'],
       ['Влажность', 'ПВХ-потолок подходит для ванной и кухни', 'Нужны влагостойкие плиты и аккуратная отделка'],
@@ -152,7 +152,7 @@ const CONTENT: Record<string, Content> = {
     ],
     sections: [
       {
-        h: 'Монтаж за один день и без пыли',
+        h: 'Монтаж за один день и с минимумом пыли',
         p: [
           'Подвесной потолок – это каркас, резка плит, шпаклёвка, шлифовка и покраска: несколько дней работы и много пыли. Натяжной потолок крепится к профилю по периметру стен, а полотно натягивается с подогревом. Большинство помещений готовы за один день, мебель выносить не нужно.',
         ],
@@ -222,7 +222,7 @@ const CONTENT: Record<string, Content> = {
     tableHead: ['', 'Stretch ceiling', 'Suspended ceiling'],
     table: [
       ['Installation', 'Usually one day', 'Several days (frame, boards, filling, painting)'],
-      ['Dust and mess', 'Dust-free, furniture can stay', 'Cutting and sanding create dust'],
+      ['Dust and mess', 'Minimal dust, furniture can stay', 'Cutting and sanding create dust'],
       ['Room height', 'Only a few centimetres (a bit more with lights)', 'The frame usually takes more height'],
       ['Surface', 'Seamless, no cracks', 'Board joints or filled seams that can crack over time'],
       ['Moisture', 'PVC ceilings suit bathrooms and kitchens', 'Needs moisture-resistant boards and careful finishing'],
@@ -232,7 +232,7 @@ const CONTENT: Record<string, Content> = {
     ],
     sections: [
       {
-        h: 'Installed in one day, without dust',
+        h: 'Installed in one day, with minimal dust',
         p: [
           'A suspended ceiling means building a frame, cutting boards, filling, sanding and painting – several days of work and a lot of dust. A stretch ceiling is fixed to a profile along the walls and the membrane is tensioned with heat. Most rooms are finished in one day and furniture can stay in place.',
         ],
