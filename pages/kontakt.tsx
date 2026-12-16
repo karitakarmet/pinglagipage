@@ -13,6 +13,7 @@ import { FiMapPin, FiPhone, FiMail, FiClock } from 'react-icons/fi';
 import Layout from '@/components/Layout';
 import PageHeader from '@/components/PageHeader';
 import CallbackForm from '@/components/CallbackForm';
+import Reviews from '@/components/Reviews';
 import { useT } from '@/lib/useT';
 
 export default function Contact() {
@@ -106,6 +107,8 @@ export default function Contact() {
           </Box>
         </SimpleGrid>
       </Container>
+
+      <Reviews />
     </Layout>
   );
 }

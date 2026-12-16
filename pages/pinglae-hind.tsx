@@ -15,6 +15,7 @@ import { FiArrowRight, FiCheck } from 'react-icons/fi';
 import Layout from '@/components/Layout';
 import PageHeader from '@/components/PageHeader';
 import CallbackForm from '@/components/CallbackForm';
+import Reviews from '@/components/Reviews';
 import { useT } from '@/lib/useT';
 
 export default function Pricing() {
@@ -142,6 +143,11 @@ export default function Pricing() {
               </HStack>
             ))}
           </HStack>
+        </Box>
+
+        {/* Google reviews */}
+        <Box mb={{ base: 8, md: 10 }}>
+          <Reviews bg='transparent' />
         </Box>
 
         {/* CTA and Form Section */}
