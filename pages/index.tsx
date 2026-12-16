@@ -13,6 +13,7 @@ import {
 import NextLink from 'next/link';
 import NextImage from 'next/image';
 import Layout from '@/components/Layout';
+import Reviews from '@/components/Reviews';
 import { useT } from '@/lib/useT';
 import {
   FiShield,
@@ -278,6 +279,8 @@ export default function Home() {
           </NextLink>
         </Box>
       </Container>
+
+      <Reviews />
 
       <Box bg='brand.700' color='white' py={{ base: 12, md: 16 }}>
         <Container maxW='4xl' textAlign='center'>
